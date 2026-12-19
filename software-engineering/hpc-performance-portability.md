@@ -16,11 +16,11 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 
 **Topics:** supercomputing, gpu, ornl, job-scheduling
 
-- **What it is:** The public user guide for Frontier, ORNL's exascale machine, covering its environment modules (Lmod), compilers, MPI, AMD GPU programming with HIP, profiling and Slurm job launch [KNOWN]. Training slides from 2024 count 9,408 compute nodes, each with one AMD EPYC CPU and four MI250X GPUs that the system shows as eight GPUs [KNOWN].
+- **What it is:** The public user guide for Frontier, ORNL's exascale machine, covering its environment modules (Lmod), compilers, MPI, AMD GPU programming with HIP, profiling and Slurm job launch [KNOWN]. OLCF's public architecture slides count 9,408 compute nodes, each with one 64-core AMD EPYC CPU and four MI250X GPUs that the system shows as eight GPUs [KNOWN].
 - **What makes it hard:** Because each MI250X shows up as two GPUs, correctly binding CPU cores, GPUs and network cards per process is a real engineering task that the guide spends a lot of effort on [KNOWN for 8 visible GPUs, INFERRED for the binding effort]. Programs must choose among Cray, AMD ROCm and GCC compiler stacks [KNOWN].
 - **What you learn:** You learn how real users interact with a top supercomputer: modules, compilers, job scripts and GPU mapping [INFERRED]. It is local to East Tennessee and matches what ORNL interns use [INFERRED].
 - **Start here:** Read the Frontier User Guide sections 'System Overview' and 'Programming Environment', then write (but do not run) a small Slurm batch script that asks for one node and eight GPUs.
-- **Sources (opened 2026-12-19):** <https://docs.olcf.ornl.gov/systems/frontier_user_guide.html>, <https://extremecomputingtraining.anl.gov/wp-content/uploads/sites/96/2024/08/ATPESC-2024-Track-2-Talk-2-Holmen-Frontier-Exascale-Architecture-AMD-MI250x-and-HPE-Slingshot.pdf>
+- **Sources (opened 2026-12-19):** <https://docs.olcf.ornl.gov/systems/frontier_user_guide.html>, <https://www.olcf.ornl.gov/wp-content/uploads/2-15-23-Frontier-System-Architecture-public-v7.pdf>
 
 ### Kokkos: performance portability in C++
 
