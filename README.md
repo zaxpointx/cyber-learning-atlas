@@ -16,6 +16,9 @@ Built for one learner: a high school student on the Security+ and Network+ path 
 | Pick tools for a home lab | [Tools catalog](tools/README.md) |
 | Practice on legal hacking sites | [Practice platforms](practice/README.md) |
 | Read the good stuff (reports, talks, NIST) | [Research and talks](research/README.md) |
+| Study how real government and lab projects work inside | [Project study cards](projects/README.md) |
+| Find where the best cyber knowledge lives (labs, agencies, courses, papers) | [Source map](sources/README.md) |
+| See a real experiment with measured results | [Studies](studies/README.md), starting with [how federal patch deadlines are set](studies/bod-26-04-ssvc/README.md) |
 | Connect this to ORNL and Y-12 | [Real world layer](real-world/README.md) |
 | Look up a word | [Glossary](GLOSSARY.md) |
 
@@ -31,6 +34,9 @@ flowchart LR
   TL --> L[Labs: practice it on your own VMs]
   L --> W[Write-ups: proof you can do it]
   W --> RW[Real world: where ORNL and Y-12 do this work]
+  P[Projects: real lab and agency code] --> L
+  S[Sources: where to find more] --> P
+  P --> ST[Studies: run it and measure]
 ```
 
 ## What is in here
@@ -43,8 +49,11 @@ flowchart LR
 | [practice/](practice/README.md) | 13 legal practice platforms with cost and level, plus free cert study resources. |
 | [research/](research/README.md) | NIST guides, frameworks, yearly reports, conference talks and research feeds worth your time. |
 | [labs/](labs/README.md) | A setup lab plus 12 hands-on labs, Security+ level and up, each with goal, setup, steps and what to write up. |
+| [projects/](projects/README.md) | Study cards for open-source projects from national labs, CISA, NIST, MITRE and CMU SEI: pinned code, how it works inside, and how to practice with it. |
+| [studies/](studies/README.md) | Experiments we actually ran, with predictions written first and raw output kept. |
+| [sources/](sources/README.md) | Where good cyber knowledge lives: lab and agency GitHub orgs, free university courses, artifact-backed papers, research teams, and how to find lesser-known projects yourself. |
 | [real-world/](real-world/README.md) | How each topic shows up in ORNL and Y-12 public work, linked to the ORNL atlas. |
-| [index/](index/) | `entries.csv` and `entries.json`: all 158 entries, with type, topic, level, source URL and date checked. Built for agents and scripts. |
+| [index/](index/) | `entries.csv` and `entries.json`: all 191 entries, with type, topic, level, source URL and date checked. Built for agents and scripts. |
 | [scripts/](scripts/) | The repo checker, the index builder and a small KEV lookup tool. |
 
 ## Evidence tags

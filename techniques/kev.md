@@ -5,7 +5,7 @@
 ## What KEV is
 
 - A public list from CISA of vulnerabilities with reliable evidence of real-world exploitation. [KNOWN: https://www.cisa.gov/known-exploited-vulnerabilities-catalog]
-- U.S. federal agencies are required to fix KEV entries by a due date. Everyone else uses it as a free priority list. [KNOWN: https://www.cisa.gov/known-exploited-vulnerabilities]
+- U.S. federal agencies must fix KEV entries on a deadline. Since June 10, 2026 those deadlines come from **BOD 26-04**, which replaced BOD 22-01 (the 2021 directive that created KEV). Deadlines now depend on four answers: is it in KEV, is it automatable, partial or total control, and is the machine publicly exposed. Everyone else uses KEV as a free priority list. [KNOWN: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk] See the [BOD 26-04 study](../studies/bod-26-04-ssvc/README.md).
 - Free to download as JSON or CSV, and mirrored on GitHub under CC0. [KNOWN: https://github.com/cisagov/kev-data]
 
 ## What the numbers looked like when we checked (2026-11-22)
@@ -32,6 +32,8 @@ The 2026 Verizon DBIR found that exploiting vulnerabilities became the top way i
 | **CVSS (in NVD)** | How bad it would be if exploited | https://nvd.nist.gov/ |
 
 A simple rule of thumb: **KEV first, then high EPSS, then high CVSS.** [INFERRED: common practice, not an official rule]
+
+The official federal version is more precise: BOD 26-04's 16-row table turns KEV status, CISA's SSVC scores and internet exposure into a deadline from "fix on next upgrade" to "3 days plus forensic triage". Our study found that for KEV bugs, internet exposure alone moves 59 percent of them to a faster deadline. [KNOWN: [study](../studies/bod-26-04-ssvc/README.md)]
 
 ## Try it
 

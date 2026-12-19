@@ -1,0 +1,227 @@
+{
+  "inputs": {
+    "vulnrichment_files": 226730,
+    "cisa_adp_ssvc_records": 226166,
+    "kev_entries": 1792,
+    "kev_catalog_version": "2026.11.23",
+    "kev_date_released": "2026-11-23T19:43:55.7979Z"
+  },
+  "q1_table_match": {
+    "rows_checked": 16,
+    "mismatches": [],
+    "certcc_forensic_wording": [
+      "3 days & forensic investigation"
+    ]
+  },
+  "q2_kev_coverage": {
+    "kev_with_adp_ssvc": 1792,
+    "kev_total": 1792,
+    "pct": 100.0,
+    "by_cve_year": {
+      "2002": [
+        1,
+        1
+      ],
+      "2004": [
+        2,
+        2
+      ],
+      "2005": [
+        1,
+        1
+      ],
+      "2006": [
+        2,
+        2
+      ],
+      "2007": [
+        3,
+        3
+      ],
+      "2008": [
+        6,
+        6
+      ],
+      "2009": [
+        15,
+        15
+      ],
+      "2010": [
+        23,
+        23
+      ],
+      "2011": [
+        9,
+        9
+      ],
+      "2012": [
+        22,
+        22
+      ],
+      "2013": [
+        38,
+        38
+      ],
+      "2014": [
+        34,
+        34
+      ],
+      "2015": [
+        48,
+        48
+      ],
+      "2016": [
+        60,
+        60
+      ],
+      "2017": [
+        86,
+        86
+      ],
+      "2018": [
+        89,
+        89
+      ],
+      "2019": [
+        119,
+        119
+      ],
+      "2020": [
+        146,
+        146
+      ],
+      "2021": [
+        216,
+        216
+      ],
+      "2022": [
+        132,
+        132
+      ],
+      "2023": [
+        166,
+        166
+      ],
+      "2024": [
+        166,
+        166
+      ],
+      "2025": [
+        190,
+        190
+      ],
+      "2026": [
+        218,
+        218
+      ]
+    },
+    "kev_with_ssvc_but_no_adp_kev_block": 5,
+    "examples_missing_kev_block": [
+      "CVE-2026-104935",
+      "CVE-2026-111497",
+      "CVE-2026-133968",
+      "CVE-2026-134624",
+      "CVE-2026-48356"
+    ]
+  },
+  "q3_exploitation_value_for_kev": {
+    "active": 1782,
+    "none, scored on/after KEV listing": 4,
+    "none, scored before KEV listing": 4,
+    "poc, scored before KEV listing": 2
+  },
+  "q3_examples": [
+    {
+      "cve": "CVE-2026-109618",
+      "exploitation": "none",
+      "ssvc_timestamp": "2026-10-21",
+      "kev_date_added": "2026-10-26"
+    },
+    {
+      "cve": "CVE-2026-133968",
+      "exploitation": "none",
+      "ssvc_timestamp": "2026-11-20",
+      "kev_date_added": "2026-11-23"
+    },
+    {
+      "cve": "CVE-2026-134624",
+      "exploitation": "none",
+      "ssvc_timestamp": "2026-11-23",
+      "kev_date_added": "2026-11-23"
+    },
+    {
+      "cve": "CVE-2026-21643",
+      "exploitation": "poc",
+      "ssvc_timestamp": "2026-03-30",
+      "kev_date_added": "2026-04-13"
+    },
+    {
+      "cve": "CVE-2026-50522",
+      "exploitation": "none",
+      "ssvc_timestamp": "2026-07-14",
+      "kev_date_added": "2026-07-22"
+    },
+    {
+      "cve": "CVE-2026-55040",
+      "exploitation": "poc",
+      "ssvc_timestamp": "2026-08-13",
+      "kev_date_added": "2026-08-18"
+    },
+    {
+      "cve": "CVE-2026-58644",
+      "exploitation": "none",
+      "ssvc_timestamp": "2026-07-16",
+      "kev_date_added": "2026-07-16"
+    },
+    {
+      "cve": "CVE-2026-65660",
+      "exploitation": "none",
+      "ssvc_timestamp": "2026-09-24",
+      "kev_date_added": "2026-09-25"
+    },
+    {
+      "cve": "CVE-2026-81963",
+      "exploitation": "none",
+      "ssvc_timestamp": "2026-09-08",
+      "kev_date_added": "2026-09-08"
+    },
+    {
+      "cve": "CVE-2026-85880",
+      "exploitation": "none",
+      "ssvc_timestamp": "2026-09-08",
+      "kev_date_added": "2026-09-08"
+    }
+  ],
+  "q4_kev_timelines": {
+    "exposed=no": {
+      "14 days": 1204,
+      "3 days & forensic triage": 588
+    },
+    "exposed=yes": {
+      "3 days & forensic triage": 1500,
+      "14 days": 147,
+      "3 days": 145
+    }
+  },
+  "q4_kev_flip_pairs": {
+    "14 days -> 3 days & forensic triage": 912,
+    "3 days & forensic triage -> 3 days & forensic triage": 588,
+    "14 days -> 14 days": 147,
+    "14 days -> 3 days": 145
+  },
+  "q4_all_scored_timelines": {
+    "usable_records": 226166,
+    "exposed=no": {
+      "3 days & forensic triage": 588,
+      "14 days": 1204,
+      "fix on system upgrade": 173188,
+      "60 days": 51186
+    },
+    "exposed=yes": {
+      "3 days & forensic triage": 1500,
+      "60 days": 112901,
+      "14 days": 94507,
+      "3 days": 17258
+    }
+  }
+}

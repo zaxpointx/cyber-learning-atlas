@@ -1,7 +1,7 @@
 {
   "name": "cyber-learning-atlas index",
   "description": "Every entry in the repo with type, topic, level, source URL and date checked. Generated from entries.csv.",
-  "count": 158,
+  "count": 191,
   "entries": [
     {
       "id": "attack-t1595",
@@ -2722,6 +2722,588 @@
       "tag": "INFERRED",
       "date_checked": "2026-11-22",
       "summary": "Maps each topic here to ORNL and Y-12 public work in the ORNL atlas."
+    },
+    {
+      "id": "project-ssvc-vulnrichment",
+      "type": "project",
+      "title": "SSVC (CERT/CC) and Vulnrichment (CISA)",
+      "topic": [
+        "vulnerability-management"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "CC0-1.0 (Vulnrichment); MIT (SEI) style (SSVC)",
+      "platform_fit": "arm-ok",
+      "url": "https://github.com/cisagov/vulnrichment",
+      "path": "projects/certcc-ssvc-vulnrichment.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Decision-tree triage of vulnerabilities and CISA's public per-CVE scores; the inputs to BOD 26-04 patch deadlines."
+    },
+    {
+      "id": "project-nist-mscp",
+      "type": "project",
+      "title": "NIST macOS Security Compliance Project (mSCP)",
+      "topic": [
+        "hardening",
+        "compliance"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "CC BY 4.0",
+      "platform_fit": "arm-ok",
+      "url": "https://github.com/usnistgov/macos_security",
+      "path": "projects/nist-macos-security.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "NIST, NASA, DISA and LANL project that turns NIST 800-53 controls into one YAML rule and shell check per macOS setting."
+    },
+    {
+      "id": "project-llnl-surfactant",
+      "type": "project",
+      "title": "Surfactant (LLNL)",
+      "topic": [
+        "supply-chain",
+        "sbom"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MIT",
+      "platform_fit": "arm-ok",
+      "url": "https://github.com/llnl/Surfactant",
+      "path": "projects/llnl-surfactant.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Builds an SBOM from binaries without running them. We ran it on three macOS binaries: found both CPU slices, could not link the libSystem dependency."
+    },
+    {
+      "id": "project-cisa-prescup",
+      "type": "project",
+      "title": "CISA President's Cup challenge archive",
+      "topic": [
+        "ctf",
+        "practice"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MIT (SEI)",
+      "platform_fit": "arm-partial",
+      "url": "https://github.com/cisagov/prescup-challenges",
+      "path": "projects/cisa-presidents-cup.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Seven seasons of federal competition challenges with solution folders, plus 19 guided skilling labs mapped to NICE roles."
+    },
+    {
+      "id": "project-inl-icsnpp",
+      "type": "project",
+      "title": "ICSNPP Zeek parsers for ICS protocols (INL, CISA)",
+      "topic": [
+        "ics",
+        "network-monitoring"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "BSD-3-Clause",
+      "platform_fit": "arm-ok",
+      "url": "https://github.com/cisagov/ICSNPP",
+      "path": "projects/inl-icsnpp.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Zeek scripts and BinPAC plugins for Modbus, DNP3, BACnet, S7comm and more, each with sample pcaps and baseline logs."
+    },
+    {
+      "id": "project-mitre-hipcheck",
+      "type": "project",
+      "title": "Hipcheck (MITRE)",
+      "topic": [
+        "supply-chain"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "Apache-2.0",
+      "platform_fit": "arm-ok",
+      "url": "https://github.com/mitre/hipcheck",
+      "path": "projects/mitre-hipcheck.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Plugin-based scoring of open-source repos and packages for development-practice risk and signs of supply chain attack."
+    },
+    {
+      "id": "project-sandia-vrdp",
+      "type": "project",
+      "title": "Sandia VRDP vulnerability research course",
+      "topic": [
+        "vulnerability-research",
+        "reverse-engineering"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "BSD-3-Clause style (NTESS)",
+      "platform_fit": "n/a",
+      "url": "https://github.com/sandialabs/vrdp-snl-course",
+      "path": "projects/sandia-vrdp-course.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Sandia's course guide for new vulnerability researchers: bottom-up auditing, Ghidra and gdb guides, spot-the-bug exercises from real CVEs."
+    },
+    {
+      "id": "project-inl-malcolm",
+      "type": "project",
+      "title": "Malcolm network traffic analysis (INL, CISA)",
+      "topic": [
+        "network-monitoring",
+        "ics"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "Apache-2.0",
+      "platform_fit": "arm-partial",
+      "url": "https://github.com/cisagov/Malcolm",
+      "path": "projects/inl-malcolm.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Containerized Zeek, Suricata, Arkime and OpenSearch pipeline with enrichment. ARM64 images, but needs 24 GB RAM minimum."
+    },
+    {
+      "id": "project-cmu-ghosts",
+      "type": "project",
+      "title": "GHOSTS user simulation (CMU SEI)",
+      "topic": [
+        "cyber-range",
+        "simulation"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "MIT",
+      "platform_fit": "unknown",
+      "url": "https://github.com/cmu-sei/GHOSTS",
+      "path": "projects/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Simulated users, optionally LLM driven, that create realistic activity and traffic in lab networks."
+    },
+    {
+      "id": "project-sandia-firewheel",
+      "type": "project",
+      "title": "FIREWHEEL and minimega (Sandia)",
+      "topic": [
+        "cyber-range",
+        "emulation"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "see repo",
+      "platform_fit": "unknown",
+      "url": "https://github.com/sandialabs/firewheel",
+      "path": "projects/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Orchestrates repeatable networked cyber experiments, usually on Sandia's minimega emulation tool."
+    },
+    {
+      "id": "project-sandia-bennu",
+      "type": "project",
+      "title": "SCEPTRE bennu simulated ICS devices (Sandia)",
+      "topic": [
+        "ics",
+        "simulation"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "GPL-3.0",
+      "platform_fit": "arm-partial",
+      "url": "https://github.com/sandialabs/sceptre-bennu",
+      "path": "projects/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Models ICS field devices for emulation. Prebuilt arm64 packages not published."
+    },
+    {
+      "id": "project-re-stack",
+      "type": "project",
+      "title": "Ghidra (NSA), Kaiju (CERT/CC), OGhidra (LLNL)",
+      "topic": [
+        "reverse-engineering",
+        "ai-agents"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "Apache-2.0 (Ghidra); see repos",
+      "platform_fit": "arm-ok",
+      "url": "https://github.com/NationalSecurityAgency/ghidra",
+      "path": "projects/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Reverse engineering framework plus CERT's analysis extensions and LLNL's LLM agent bridge."
+    },
+    {
+      "id": "project-nist-caisi-evals",
+      "type": "project",
+      "title": "CAISI cyber evaluations (NIST)",
+      "topic": [
+        "ai-agents",
+        "evaluation"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "none stated",
+      "platform_fit": "unknown",
+      "url": "https://github.com/usnistgov/caisi-cyber-evals",
+      "path": "projects/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Runs AI agents on CVE-Bench, Cybench and pwn.college tasks with Inspect. Last push 2026-01-06."
+    },
+    {
+      "id": "project-aixcc-buttercup",
+      "type": "project",
+      "title": "Buttercup AI cyber reasoning system (Trail of Bits)",
+      "topic": [
+        "ai-agents",
+        "fuzzing"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "AGPL-3.0",
+      "platform_fit": "unknown",
+      "url": "https://github.com/trailofbits/buttercup",
+      "path": "projects/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Second place system at DARPA AIxCC; finds and patches software bugs."
+    },
+    {
+      "id": "project-cisa-thorium",
+      "type": "project",
+      "title": "Thorium file analysis platform (CISA)",
+      "topic": [
+        "malware-analysis"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "see repo",
+      "platform_fit": "unknown",
+      "url": "https://github.com/cisagov/thorium",
+      "path": "projects/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Scalable orchestration of file analysis tools, written in Rust."
+    },
+    {
+      "id": "project-cisa-decider",
+      "type": "project",
+      "title": "Decider and Playbook-NG (CISA)",
+      "topic": [
+        "attack-mapping",
+        "incident-response"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "see repo",
+      "platform_fit": "web",
+      "url": "https://github.com/cisagov/decider",
+      "path": "projects/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Decider maps report text to ATT&CK; Playbook-NG matches findings to countermeasures."
+    },
+    {
+      "id": "project-nsa-elitewolf",
+      "type": "project",
+      "title": "ELITEWOLF OT monitoring signatures (NSA)",
+      "topic": [
+        "ics",
+        "detection"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "see repo",
+      "platform_fit": "n/a",
+      "url": "https://github.com/nsacyber/ELITEWOLF",
+      "path": "projects/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Signatures and analytics for monitoring OT networks. Last push 2024-01-07."
+    },
+    {
+      "id": "study-bod-26-04-ssvc",
+      "type": "study",
+      "title": "Study: rebuilding BOD 26-04 patch deadlines from public data",
+      "topic": [
+        "vulnerability-management"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "MIT (script); CC0 (data)",
+      "platform_fit": "arm-ok",
+      "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+      "path": "studies/bod-26-04-ssvc/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "CERT/CC table matches CISA's 16 rows; all 1,792 KEV CVEs have CISA SSVC values; internet exposure moves 59 percent of KEV CVEs to faster deadlines."
+    },
+    {
+      "id": "source-overview",
+      "type": "source",
+      "title": "Source map: where good cyber knowledge lives",
+      "topic": [
+        "discovery"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "n/a",
+      "url": "https://www.osti.gov/",
+      "path": "sources/README.md",
+      "tag": "INFERRED",
+      "date_checked": "2026-11-24",
+      "summary": "National labs, agencies, FFRDCs, free university courses, artifact-backed papers, research teams, and a method for finding lesser-known projects."
+    },
+    {
+      "id": "source-seed-labs",
+      "type": "source",
+      "title": "SEED Labs (Syracuse University)",
+      "topic": [
+        "hands-on-labs"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "see site",
+      "platform_fit": "arm-ok",
+      "url": "https://seedsecuritylabs.org/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "40+ NSF-funded hands-on security labs used at 1,180 institutions, with an Apple Silicon setup path."
+    },
+    {
+      "id": "source-berkeley-cs161",
+      "type": "source",
+      "title": "Berkeley CS 161 Computer Security textbook",
+      "topic": [
+        "fundamentals"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "see site",
+      "platform_fit": "web",
+      "url": "https://textbook.cs161.org/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Free 39-chapter textbook: memory safety, crypto, web and network security."
+    },
+    {
+      "id": "source-cybok",
+      "type": "source",
+      "title": "CyBOK 1.2 (Cyber Security Body of Knowledge)",
+      "topic": [
+        "fundamentals"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "see site",
+      "platform_fit": "web",
+      "url": "https://www.cybok.org/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Free reference covering 21 knowledge areas, written by 115 experts."
+    },
+    {
+      "id": "source-secartifacts",
+      "type": "source",
+      "title": "Security Research Artifacts",
+      "topic": [
+        "research-papers"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://secartifacts.github.io/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Lists security papers whose code and data passed artifact review: the shortcut from paper to runnable code."
+    },
+    {
+      "id": "source-osti-doecode",
+      "type": "source",
+      "title": "OSTI.gov and DOE CODE",
+      "topic": [
+        "research-papers",
+        "lab-software"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://www.osti.gov/doecode/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "DOE's free library of lab reports and its catalog of lab software."
+    },
+    {
+      "id": "source-cisagov-github",
+      "type": "source",
+      "title": "CISA on GitHub",
+      "topic": [
+        "government-code"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "varies",
+      "platform_fit": "web",
+      "url": "https://github.com/cisagov",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "About 500 public repos: KEV data, Vulnrichment, President's Cup, Malcolm, ScubaGear, Thorium and more."
+    },
+    {
+      "id": "source-lab-github-orgs",
+      "type": "source",
+      "title": "National lab GitHub orgs (INL, Sandia, LLNL, LANL, PNNL)",
+      "topic": [
+        "government-code"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "varies",
+      "platform_fit": "web",
+      "url": "https://github.com/sandialabs",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Mostly science code; filter by security terms to find tools like VRDP, FIREWHEEL, Surfactant and ICS parsers."
+    },
+    {
+      "id": "source-cmu-sei-certcc",
+      "type": "source",
+      "title": "CMU SEI and CERT/CC",
+      "topic": [
+        "vulnerability-management",
+        "research"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "varies",
+      "platform_fit": "web",
+      "url": "https://kb.cert.org/vuls/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Vulnerability notes, SSVC, Kaiju, GHOSTS, cyber range tools and the SEI digital library."
+    },
+    {
+      "id": "source-nsa-codebreaker",
+      "type": "source",
+      "title": "NSA Codebreaker Challenge",
+      "topic": [
+        "reverse-engineering",
+        "competition"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://nsa-codebreaker.org/home",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Yearly reverse engineering challenge for people with a recognized U.S. school or university email. 2026 season ends 2027-01-20."
+    },
+    {
+      "id": "source-doe-cyberforce",
+      "type": "source",
+      "title": "DOE CyberForce Program",
+      "topic": [
+        "competition",
+        "careers"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://cyberforce.energy.gov/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "DOE student cyber-physical defense competitions; 18+ and enrolled in college for Conquer the Hill. Public 101 Library."
+    },
+    {
+      "id": "source-aixcc",
+      "type": "source",
+      "title": "DARPA AI Cyber Challenge (AIxCC)",
+      "topic": [
+        "ai-agents",
+        "competition"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://aicyberchallenge.com/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Results and open-source AI systems from DARPA's challenge: 54 of 63 synthetic bugs found, 68 percent patched."
+    },
+    {
+      "id": "source-dfir-report",
+      "type": "source",
+      "title": "The DFIR Report",
+      "topic": [
+        "incident-response"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://thedfirreport.com/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Detailed intrusion timelines from real cases; good tabletop material."
+    },
+    {
+      "id": "source-inl-cie",
+      "type": "source",
+      "title": "INL Cyber-Informed Engineering",
+      "topic": [
+        "ics",
+        "engineering"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://inl.gov/national-security/cie/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Designing systems so digital compromise cannot easily cause physical harm; knowledge hub and resource library."
+    },
+    {
+      "id": "source-cae-sfs",
+      "type": "source",
+      "title": "CAE in Cybersecurity and CyberCorps SFS",
+      "topic": [
+        "careers",
+        "college"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://www.caecommunity.org/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "NSA-designated college programs and the federal scholarship-for-service program, for choosing colleges."
     }
   ]
 }

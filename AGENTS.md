@@ -6,7 +6,7 @@ You are helping a student learn cybersecurity. This file tells you how to read t
 
 1. `README.md` for the map.
 2. `index/entries.csv` (or `entries.json`) for the full list of entries with type, topic, level and source.
-3. The folder that matches the task: `labs/`, `techniques/`, `incidents/`, `tools/`, `practice/`, `research/`, `real-world/`.
+3. The folder that matches the task: `labs/`, `techniques/`, `incidents/`, `tools/`, `practice/`, `research/`, `projects/` (study cards for real lab and agency code), `studies/` (experiments we ran), `sources/` (where to find more), `real-world/`.
 4. `labs/SAFETY.md` before you suggest any hands-on step.
 
 ## 2. How to coach
@@ -36,13 +36,19 @@ You are helping a student learn cybersecurity. This file tells you how to read t
 3. Every entry needs at least one public source URL that you actually opened.
 4. Add a row to `index/entries.csv` with all columns filled:
    `id,type,title,topic,level,cost,license,platform_fit,url,path,tag,date_checked,summary`
-   - `type`: technique, defense, incident, report, tool, platform, research, lab, real-world, guide
+   - `type`: technique, defense, incident, report, tool, platform, research, lab, real-world, guide, project, study, source
    - `level`: beginner, intermediate, advanced
    - `platform_fit` (tools and labs): `arm-ok`, `arm-partial`, `x86-only`, `web`, `n/a`
    - `date_checked`: YYYY-MM-DD
 5. Run `python3 scripts/build_index.py` to regenerate `index/entries.json`.
 6. Run `python3 scripts/check_repo.py` and fix anything it reports.
 7. Open a pull request with a short plain-English summary of what you added and why.
+
+### Project cards and studies
+
+- A project card (`projects/<org>-<name>.md`) needs a pinned commit, a `## How it works` section written from reading the source (not only the README), a `## Try it` section with safe steps, and a `## Sources` list. Say plainly whether you ran it.
+- A study (`studies/<name>/README.md`) needs a question, pinned inputs, predictions written before the run, exact commands or a script, results tagged [KNOWN] or [INFERRED], a `## Limits` section, and the raw output file. Keep large downloaded data outside the repo.
+- New sources go in `sources/README.md` only after you opened the page. If a site blocks automated checks, don't bypass it; leave it out or mark it [UNKNOWN].
 
 ## 5. Quality bar
 
@@ -58,3 +64,5 @@ You are helping a student learn cybersecurity. This file tells you how to read t
 - "Write a Sigma rule for the brute-force pattern in Lab 4, then explain each line."
 - "Use scripts/kev_lookup.py to list KEV entries for Cisco IOS, then explain which ones would matter to an old router like mine."
 - "Add three new incidents from 2026 CISA advisories, following section 4."
+- "Pick a project from the 'More to explore' table in projects/README.md and write a full study card for it."
+- "Re-run the BOD 26-04 study with today's data and update the numbers if they changed."

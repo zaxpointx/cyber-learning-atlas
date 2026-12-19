@@ -9,6 +9,8 @@ Checks:
   5. No em dashes or en dashes in Markdown, CSV or JSON (house style).
   6. Every lab has Goal, Steps (or Part), and Write-up sections.
   7. Every incident page has the required sections and at least one source.
+  8. Every project card has a pinned commit and the required sections.
+  9. Every study has a question, predictions, results, limits, sources and a raw output file.
 Exit code 1 on any error.
 """
 import csv
@@ -26,11 +28,13 @@ REQUIRED = [
     "techniques/README.md", "techniques/kev.md", "incidents/README.md", "incidents/yearly-reports.md",
     "tools/README.md", "practice/README.md", "research/README.md", "labs/README.md",
     "labs/SAFETY.md", "labs/WRITEUP-TEMPLATE.md", "real-world/README.md",
+    "projects/README.md", "studies/README.md", "sources/README.md",
     "index/entries.csv", "index/entries.json",
 ]
 COLUMNS = ["id", "type", "title", "topic", "level", "cost", "license", "platform_fit",
            "url", "path", "tag", "date_checked", "summary"]
-TYPES = {"technique", "defense", "incident", "report", "tool", "platform", "research", "lab", "real-world", "guide"}
+TYPES = {"technique", "defense", "incident", "report", "tool", "platform", "research", "lab", "real-world", "guide",
+         "project", "study", "source"}
 LEVELS = {"beginner", "intermediate", "advanced"}
 FITS = {"arm-ok", "arm-partial", "x86-only", "web", "n/a", "unknown"}
 TAGS = {"KNOWN", "INFERRED", "UNKNOWN"}
@@ -142,6 +146,30 @@ def check_sections():
                 err(f"{rel}: missing {s}")
         if not re.search(r"## Sources\s+- https://", t):
             err(f"{rel}: needs at least one https source under ## Sources")
+    for p in sorted((ROOT / "projects").glob("*.md")):
+        if p.name == "README.md":
+            continue
+        t = p.read_text(encoding="utf-8")
+        rel = p.relative_to(ROOT)
+        if not re.search(r"pinned at `[0-9a-f]{40}`", t):
+            err(f"{rel}: needs a pinned 40-character commit (pinned at `<sha>`)")
+        for s in ["**What it is:**", "## How it works", "## Try it", "## Sources"]:
+            if s not in t:
+                err(f"{rel}: missing {s}")
+        if not re.search(r"## Sources\s+- https://", t):
+            err(f"{rel}: needs at least one https source under ## Sources")
+    for d in sorted(x for x in (ROOT / "studies").iterdir() if x.is_dir()):
+        rel = d.relative_to(ROOT)
+        readme = d / "README.md"
+        if not readme.exists():
+            err(f"{rel}: missing README.md")
+            continue
+        t = readme.read_text(encoding="utf-8")
+        for s in ["**Question:**", "## Predictions", "## Results", "## Limits", "## Sources"]:
+            if s not in t:
+                err(f"{rel}/README.md: missing {s}")
+        if not any(f.suffix in {".json", ".txt", ".csv"} for f in d.iterdir()):
+            err(f"{rel}: needs a raw output file (.json, .txt or .csv)")
 
 
 def main():

@@ -31,6 +31,10 @@ This repo cloned on `parrot` (or your Mac). Read [techniques/kev.md](../techniqu
 - Why isn't "highest CVSS first" the best plan by itself?
 - What do you do about the router if no patch will ever come? (Replace it or keep it isolated.)
 
+## Go deeper
+
+Redo step 5 with the real federal rule: run the [BOD 26-04 study](../studies/bod-26-04-ssvc/README.md) and sort your plan by its timelines instead of the rule of thumb. The [SSVC and Vulnrichment card](../projects/certcc-ssvc-vulnrichment.md) explains where the scores come from.
+
 ## Write-up
 
 Your patch plan table and a short paragraph on the router decision.
