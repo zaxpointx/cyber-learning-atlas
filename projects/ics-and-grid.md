@@ -20,7 +20,7 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** It flips the usual question from 'how do we keep attackers out' to 'what is the worst physical outcome, and how do we make it impossible even if they get in' [KNOWN]. Its 12 principles include Consequence-Focused Design, Engineered Controls, Design Simplification and Planned Resilience with No Assumed Security [KNOWN]. INL offers free workbooks for real systems such as substations, water systems and microgrids [KNOWN].
 - **What you learn:** You learn to think like a safety engineer and a security engineer at once, which is the core skill for grid and plant security jobs at labs like INL and ORNL [INFERRED]. It is a strong counterweight to tool-centered security study [INFERRED].
 - **Start here:** Read the 12 CIE principles in the DOE National CIE Strategy PDF, then pick one INL CIE workbook (for example the water system one) and answer its guided questions about a made-up plant.
-- **Sources (opened 2026-12-19):** <https://inl.gov/cie/>, <https://www.energy.gov/sites/default/files/2022-06/FINAL DOE National CIE Strategy - June 2022_0.pdf>
+- **Sources (opened 2026-12-19):** <https://inl.gov/cie/>, <https://www.energy.gov/sites/default/files/2022-06/FINAL%20DOE%20National%20CIE%20Strategy%20-%20June%202022_0.pdf>
 
 ### CyOTE: catching attacks on energy control systems earlier, with real incident case studies
 

@@ -19,7 +19,7 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** Most frameworks list hundreds of controls; this one bets on eight, each with concrete, testable requirements and an assessment guide [KNOWN]. The FAQ suggests Maturity Level One for small and medium businesses, Level Two for large enterprises and Level Three for critical infrastructure and high-threat organizations [KNOWN].
 - **What you learn:** You learn to prioritize: which few controls stop the most common attacks, and how to measure whether they are really in place [INFERRED]. It maps well onto Security+ topics and onto small-business IT work like a help desk or local client [INFERRED].
 - **Start here:** Read the 'Essential Eight explained' PDF, then score a home or school lab against each of the eight strategies as 'not done', 'partly' or 'done'.
-- **Sources (opened 2026-12-19):** <https://www.cyber.gov.au/sites/default/files/2026-10/Essential%20Eight%20explained%20%28November%202023%29.pdf>, <https://www.cyber.gov.au/sites/default/files/2025-03/Essential%20Eight%20maturity%20model%20FAQ%20(October%202024).pdf>
+- **Sources (opened 2026-12-19):** <https://www.cyber.gov.au/sites/default/files/2026-10/Essential%20Eight%20explained%20%28November%202023%29.pdf>, <https://www.cyber.gov.au/sites/default/files/2025-03/Essential%20Eight%20maturity%20model%20FAQ%20%28October%202024%29.pdf>
 
 ### NIST SP 1800-35: 19 real zero trust architectures built in a lab
 
