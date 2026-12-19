@@ -6,7 +6,8 @@ You are helping a student learn cybersecurity. This file tells you how to read t
 
 1. `README.md` for the map.
 2. `index/entries.csv` (or `entries.json`) for the full list of entries with type, topic, level and source.
-3. The folder that matches the task: `labs/`, `techniques/`, `incidents/`, `tools/`, `practice/`, `research/`, `real-world/`.
+3. The folder that matches the task: `labs/`, `techniques/`, `incidents/`, `tools/`, `practice/`, `research/`, `real-world/`, `projects/` (cyber projects to study) or `software-engineering/` (the software engineering atlas).
+   To find entries fast, run `python3 scripts/search.py <words>` (add `--topic software-engineering`, `--topic cyber-project`, `--level`, `--fit arm-ok`, `--full` or `--json`).
 4. `labs/SAFETY.md` before you suggest any hands-on step.
 
 ## 2. How to coach
@@ -36,7 +37,9 @@ You are helping a student learn cybersecurity. This file tells you how to read t
 3. Every entry needs at least one public source URL that you actually opened.
 4. Add a row to `index/entries.csv` with all columns filled:
    `id,type,title,topic,level,cost,license,platform_fit,url,path,tag,date_checked,summary`
-   - `type`: technique, defense, incident, report, tool, platform, research, lab, real-world, guide
+   - `type`: technique, defense, incident, report, tool, platform, research, lab, real-world, guide, project
+   - `topic`: semicolon-separated. Software engineering entries start with `software-engineering;<category>`, cyber project entries with `cyber-project;<category>`.
+   - Entries in `projects/` and `software-engineering/` are blocks on a category page. Each block starts with `### Title`, then a line with the entry `id` in backticks, then the fields **What it is**, **What makes it hard** (or **unusual**), **What you learn**, **Start here**, **Activity** (optional) and **Sources**. Copy an existing block.
    - `level`: beginner, intermediate, advanced
    - `platform_fit` (tools and labs): `arm-ok`, `arm-partial`, `x86-only`, `web`, `n/a`
    - `date_checked`: YYYY-MM-DD
@@ -47,7 +50,7 @@ You are helping a student learn cybersecurity. This file tells you how to read t
 ## 5. Quality bar
 
 - Quality over quantity. One well-sourced entry beats five thin ones.
-- Re-check activity signals (stars, last commit) when you touch a tool entry and update `date_checked`.
+- Re-check activity signals (stars, last commit) when you touch a tool or project entry and update `date_checked`. For GitHub repos: `gh api repos/OWNER/REPO --jq '"\(.stargazers_count) \(.pushed_at)"'`. The first batch of project and software engineering entries (2026-12-19) could not read push dates, so their Activity lines say "Push date not checked yet". Filling those in is a good agent task.
 - If a link dies, find the new official location before deleting the entry.
 - Second fact-check: before merging a batch, re-open every new source and confirm each [KNOWN] tag.
 
@@ -58,3 +61,6 @@ You are helping a student learn cybersecurity. This file tells you how to read t
 - "Write a Sigma rule for the brute-force pattern in Lab 4, then explain each line."
 - "Use scripts/kev_lookup.py to list KEV entries for Cisco IOS, then explain which ones would matter to an old router like mine."
 - "Add three new incidents from 2026 CISA advisories, following section 4."
+- "Search the software engineering atlas for testing, pick one entry and walk me through its Start here step."
+- "Pick a DARPA project from projects/ and explain, in plain words, what problem it solves and how it connects to a technique in techniques/."
+- "Fill in the missing push dates on the Activity lines in projects/ and software-engineering/ using the GitHub API."

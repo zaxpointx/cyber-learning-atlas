@@ -9,6 +9,8 @@ Checks:
   5. No em dashes or en dashes in Markdown, CSV or JSON (house style).
   6. Every lab has Goal, Steps (or Part), and Write-up sections.
   7. Every incident page has the required sections and at least one source.
+  8. Every project and software engineering entry has its id on its page, the standard
+     fields, and at least one https source.
 Exit code 1 on any error.
 """
 import csv
@@ -26,11 +28,12 @@ REQUIRED = [
     "techniques/README.md", "techniques/kev.md", "incidents/README.md", "incidents/yearly-reports.md",
     "tools/README.md", "practice/README.md", "research/README.md", "labs/README.md",
     "labs/SAFETY.md", "labs/WRITEUP-TEMPLATE.md", "real-world/README.md",
+    "software-engineering/README.md", "projects/README.md", "scripts/search.py",
     "index/entries.csv", "index/entries.json",
 ]
 COLUMNS = ["id", "type", "title", "topic", "level", "cost", "license", "platform_fit",
            "url", "path", "tag", "date_checked", "summary"]
-TYPES = {"technique", "defense", "incident", "report", "tool", "platform", "research", "lab", "real-world", "guide"}
+TYPES = {"technique", "defense", "incident", "report", "tool", "platform", "research", "lab", "real-world", "guide", "project"}
 LEVELS = {"beginner", "intermediate", "advanced"}
 FITS = {"arm-ok", "arm-partial", "x86-only", "web", "n/a", "unknown"}
 TAGS = {"KNOWN", "INFERRED", "UNKNOWN"}
@@ -144,6 +147,29 @@ def check_sections():
             err(f"{rel}: needs at least one https source under ## Sources")
 
 
+def check_entry_pages():
+    """Entries in software-engineering/ and projects/ are blocks on category pages, found by id."""
+    with (ROOT / "index" / "entries.csv").open(newline="", encoding="utf-8") as f:
+        rows = [r for r in csv.DictReader(f)
+                if r["path"].startswith(("software-engineering/", "projects/"))]
+    for r in rows:
+        p = ROOT / r["path"]
+        if not p.exists():
+            continue
+        t = p.read_text(encoding="utf-8")
+        i = t.find(f"`{r['id']}`")
+        if i < 0:
+            err(f"{r['path']}: entry {r['id']} not found on its page")
+            continue
+        end = t.find("\n### ", i)
+        block = t[i: end if end >= 0 else len(t)]
+        for field in ["**What it is:**", "**What you learn:**", "**Start here:**", "**Sources"]:
+            if field not in block:
+                err(f"{r['path']}: entry {r['id']} missing {field}")
+        if "<https://" not in block:
+            err(f"{r['path']}: entry {r['id']} needs an https source")
+
+
 def main():
     check_required()
     if not errors:
@@ -151,6 +177,7 @@ def main():
         check_json_in_sync()
     check_links_and_dashes()
     check_sections()
+    check_entry_pages()
     if errors:
         print(f"{len(errors)} problem(s):")
         for e in errors:

@@ -16,6 +16,8 @@ Built for one learner: a high school student on the Security+ and Network+ path 
 | Pick tools for a home lab | [Tools catalog](tools/README.md) |
 | Practice on legal hacking sites | [Practice platforms](practice/README.md) |
 | Read the good stuff (reports, talks, NIST) | [Research and talks](research/README.md) |
+| Study the most unusual cyber projects on the planet (DARPA, NSA, CISA, labs, open source) | [Cyber projects atlas](projects/README.md) |
+| Learn from the hardest software engineering projects (labs, NASA, CERN, industry) | [Software engineering atlas](software-engineering/README.md) |
 | Connect this to ORNL and Y-12 | [Real world layer](real-world/README.md) |
 | Look up a word | [Glossary](GLOSSARY.md) |
 
@@ -31,6 +33,16 @@ flowchart LR
   TL --> L[Labs: practice it on your own VMs]
   L --> W[Write-ups: proof you can do it]
   W --> RW[Real world: where ORNL and Y-12 do this work]
+  P[Projects: where the field is going] --> T
+  SE[Software engineering atlas: how hard software is built] --> P
+```
+
+## Search it
+
+```
+python3 scripts/search.py fuzzing
+python3 scripts/search.py testing --topic software-engineering
+python3 scripts/search.py grid --topic cyber-project --json
 ```
 
 ## What is in here
@@ -44,8 +56,10 @@ flowchart LR
 | [research/](research/README.md) | NIST guides, frameworks, yearly reports, conference talks and research feeds worth your time. |
 | [labs/](labs/README.md) | A setup lab plus 12 hands-on labs, Security+ level and up, each with goal, setup, steps and what to write up. |
 | [real-world/](real-world/README.md) | How each topic shows up in ORNL and Y-12 public work, linked to the ORNL atlas. |
-| [index/](index/) | `entries.csv` and `entries.json`: all 158 entries, with type, topic, level, source URL and date checked. Built for agents and scripts. |
-| [scripts/](scripts/) | The repo checker, the index builder and a small KEV lookup tool. |
+| [projects/](projects/README.md) | 43 cyber projects worth studying: DARPA AIxCC, HACMS, TRACTOR and SafeDocs, NSA and CISA open source, INL grid work, fuzzing, supply chain trust, crypto and secure hardware. |
+| [software-engineering/](software-engineering/README.md) | 56 of the hardest, most instructive software projects and guides: national lab and exascale software, NASA and CERN, SQLite, FoundationDB, seL4, and the best free courses. |
+| [index/](index/) | `entries.csv` and `entries.json`: all 257 entries, with type, topic, level, source URL and date checked. Built for agents and scripts. |
+| [scripts/](scripts/) | The repo checker, the index builder, a search tool (`search.py`) and a small KEV lookup tool. |
 
 ## Evidence tags
 

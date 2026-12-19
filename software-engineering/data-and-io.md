@@ -1,0 +1,50 @@
+# Data and I/O at scale
+
+Moving and storing petabytes to exabytes of science data.
+
+Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNOWN]** stated in the linked source, **[INFERRED]** our reasoning, **[UNKNOWN]** looked for and not found.
+
+| Entry | Level | Cost | In one line |
+|---|---|---|---|
+| [ADIOS2: the Adaptable I/O System](#adios2-the-adaptable-io-system) | intermediate | free | ORNL's I/O framework that lets simulations write petabytes or stream data live to analysis code through one swappable API. |
+| [HDF5: a data format built to last decades](#hdf5-a-data-format-built-to-last-decades) | intermediate | free | The 1998 scientific data format that must still read every file it ever wrote, a lesson in long-term compatibility. |
+| [Rucio and the Worldwide LHC Computing Grid](#rucio-and-the-worldwide-lhc-computing-grid) | advanced | free | The system that keeps exabytes of LHC data copied across 120+ sites worldwide using declarative replication rules. |
+
+### ADIOS2: the Adaptable I/O System
+
+`se-adios2` | **Who:** Oak Ridge National Laboratory with Kitware, LBNL, Georgia Tech and Rutgers | **Level:** intermediate | **Cost:** free | **License:** Apache-2.0 | **Runs on your Mac or Linux laptop:** yes
+
+**Topics:** io, streaming, in-situ, ornl | **Most students don't know this one**
+
+- **What it is:** ADIOS2 is an ORNL-led I/O framework for writing and streaming self-describing data, used by supercomputer codes that write and read up to several petabytes in one run [KNOWN]. It has a C++ core with Python, C, Fortran and Matlab bindings and releases about every six months [KNOWN].
+- **What makes it hard:** At exascale, disks are far slower than compute, so ADIOS2 uses one API with swappable 'engines': write to files, or stream data over TCP, RDMA or MPI straight into analysis code running at the same time [KNOWN]. Keeping one API while the transport changes underneath is a strong abstraction design lesson [INFERRED].
+- **What you learn:** You learn the step-based streaming model and why I/O, not math, often limits big simulations [INFERRED]. It is ORNL software you can install with pip or conda [INFERRED].
+- **Start here:** Read the ADIOS2 introduction page, then follow its Python 'hello world' write and read example and switch the engine from file to another engine listed in the Supported Engines page.
+- **Activity:** about 329 stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Sources (opened 2026-12-19):** <https://adios2.readthedocs.io/en/latest/introduction/introduction.html>, <https://github.com/ornladios/ADIOS2>
+
+### HDF5: a data format built to last decades
+
+`se-hdf5` | **Who:** The HDF Group (spun out of NCSA) | **Level:** intermediate | **Cost:** free | **License:** BSD-style | **Runs on your Mac or Linux laptop:** yes
+
+**Topics:** file-formats, compatibility, scientific-data, long-term-maintenance
+
+- **What it is:** HDF5 is a self-describing file format and library for large scientific data, first released in 1998 by NCSA, NASA and DOE lab partners; the HDF family dates to 1987 and NASA chose HDF for its Earth Observing System [KNOWN].
+- **What makes it hard:** Every HDF5 library release promises to read all HDF5 files from that or any earlier release, so code written today must still open data from the 1990s [KNOWN]. Forward compatibility is not promised, which forces careful choices about default file-format versions [KNOWN].
+- **What you learn:** You learn what long-term compatibility costs in a file format, a lesson that applies to any API or database schema [INFERRED]. ECP's PSIP pilot also used HDF5 to improve its process [KNOWN, see the IDEAS-ECP entry].
+- **Start here:** Read the HDF5 backward/forward compatibility FAQ, then use h5py in Python to write a dataset with attributes and inspect it with h5dump.
+- **Activity:** about 1.0k stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Sources (opened 2026-12-19):** <https://support.hdfgroup.org/about/history.html>, <https://support.hdfgroup.org/HDF5/faq/bkfwd-compat.html>, <https://github.com/HDFGroup/hdf5>
+
+### Rucio and the Worldwide LHC Computing Grid
+
+`se-rucio-wlcg` | **Who:** CERN, ATLAS collaboration and partners | **Level:** advanced | **Cost:** free | **License:** Apache-2.0 | **Runs on your Mac or Linux laptop:** partly
+
+**Topics:** distributed-data, declarative-systems, grid-computing, physics | **Most students don't know this one**
+
+- **What it is:** Rucio is the distributed data management system built for ATLAS; ATLAS and CMS now each manage more than an exabyte with it, across over 120 sites for ATLAS, with tens of petabytes moved daily [KNOWN]. It runs on the WLCG, which links institutes in over 70 countries [KNOWN].
+- **What makes it hard:** Users write declarative 'replication rules' (how many copies, where, for how long) and daemons make reality match, retrying through constant failures of disks and networks worldwide [KNOWN for rules and daemons, INFERRED for failure handling]. In 2018 its catalog already held about 960 million files [KNOWN].
+- **What you learn:** You learn declarative, self-healing system design (like Kubernetes, but for data) and how a catalog stays consistent at billion-file scale [INFERRED]. DUNE, Belle II, LIGO/Virgo and SKA also use it [KNOWN].
+- **Start here:** Read sections 2 and 3 of the Rucio paper (concepts and architecture), then draw the client, server, daemon and database layers and label where a replication rule is enforced.
+- **Activity:** about 322 stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Sources (opened 2026-12-19):** <https://ar5iv.labs.arxiv.org/html/1902.09857>, <https://ep-news-wp.web.cern.ch/?p=6782>, <https://wlcg-public.web.cern.ch/about>, <https://github.com/rucio/rucio>
