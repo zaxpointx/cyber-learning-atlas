@@ -20,7 +20,7 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** It has carried physics data across about 30 years, and its TTree format, designed about 25 years ago, is now being replaced by RNTuple for the High-Luminosity LHC, which will produce 90% of all LHC data [KNOWN]. RNTuple is deliberately not compatible with TTree, a hard migration for a whole field [KNOWN].
 - **What you learn:** You learn columnar storage, schema evolution and how a field plans a format migration years ahead [INFERRED]. ROOT also includes an interactive C++ interpreter, which is unusual [KNOWN for CINT in the paper].
 - **Start here:** Install ROOT (conda or the root.cern install page), open the interactive prompt and follow the first 'Getting started' guide on root.cern/learn to fill and draw a histogram.
-- **Activity:** about 3.3k stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Activity:** 3.4k stars; last push 2026-12-19 (GitHub API for root-project/root, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://ar5iv.labs.arxiv.org/html/1508.07749>, <https://root.cern.ch/blog/rntuple-update/>, <https://github.com/root-project/root>
 
 ### PyCBC: gravitational-wave search software
@@ -33,7 +33,7 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** Signals are far weaker than detector noise, so the search must compare data against huge banks of template waveforms and tell real events from glitches with known false-alarm rates [INFERRED]. Because claims of discovery rest on it, the software must be reproducible and statistically rigorous [INFERRED].
 - **What you learn:** You learn signal processing, matched filtering and how scientific Python codes stay reproducible for major results [INFERRED]. The tutorials use real public LIGO data [INFERRED].
 - **Start here:** Open the PyCBC-Tutorials repository linked from the PyCBC home page and run the first notebook in your browser to load real detector data.
-- **Activity:** about 390 stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Activity:** 396 stars; last push 2026-12-18 (GitHub API for gwastro/pycbc, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://pycbc.org/pycbc/latest/html/index.html>, <https://github.com/gwastro/pycbc>
 
 ### E3SM and SCREAM: DOE's exascale climate model
@@ -46,5 +46,5 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** Climate models are huge legacy Fortran codes, and SCREAM's team chose to rewrite a major component so it could run on both AMD and NVIDIA GPUs, the first climate model of its kind to do so, winning the first Gordon Bell Prize for Climate Modelling [KNOWN]. The repo warns its master branch is not validated and tells users to use maintenance branches, a sign of how heavy model validation is [KNOWN].
 - **What you learn:** You learn the costs and payoffs of a full rewrite versus porting, and how a coupled model splits into components [INFERRED].
 - **Start here:** Read the Kokkos blog post on the SCREAM Gordon Bell win, then browse the E3SM repo's components folder and list which component models it couples.
-- **Activity:** about 455 stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Activity:** 455 stars; last push 2026-12-19 (GitHub API for E3SM-Project/E3SM, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://kokkos.org/blog/gordon-bell-prize-2023/>, <https://github.com/E3SM-Project/E3SM>, <https://newsreleases.sandia.gov/cloud_models/>

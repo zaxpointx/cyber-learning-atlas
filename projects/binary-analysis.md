@@ -18,5 +18,5 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** Symbolic execution treats program inputs as math variables and asks a constraint solver which input reaches a given line, which explodes in cost as paths multiply [INFERRED]. angr came out of academic and competition work, and its team's tooling grew from automated hacking contests (the CTF team behind it) [KNOWN for the CTF team, INFERRED for the history].
 - **What you learn:** You learn how a binary becomes a control-flow graph, an intermediate language and a set of constraints, which is the core of modern automated program analysis [INFERRED]. It is a bridge between the Fuzzing Book's ideas and real compiled code [INFERRED].
 - **Start here:** pip install angr (an Apple Silicon wheel exists), then work through the docs' 'Top-level interfaces' page on a small crackme-style program you compile yourself.
-- **Activity:** 9.1k stars (GitHub page copy 2026-09-20); PyPI release 10.0.9 on 2026-12-16. Push date not checked yet.
+- **Activity:** 9.5k stars; PyPI release 10.0.9 on 2026-12-16; last push 2026-12-19 (GitHub API for angr/angr, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://github.com/angr/angr>, <https://pypi.org/project/angr/>

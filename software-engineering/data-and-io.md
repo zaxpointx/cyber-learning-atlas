@@ -20,7 +20,7 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** At exascale, disks are far slower than compute, so ADIOS2 uses one API with swappable 'engines': write to files, or stream data over TCP, RDMA or MPI straight into analysis code running at the same time [KNOWN]. Keeping one API while the transport changes underneath is a strong abstraction design lesson [INFERRED].
 - **What you learn:** You learn the step-based streaming model and why I/O, not math, often limits big simulations [INFERRED]. It is ORNL software you can install with pip or conda [INFERRED].
 - **Start here:** Read the ADIOS2 introduction page, then follow its Python 'hello world' write and read example and switch the engine from file to another engine listed in the Supported Engines page.
-- **Activity:** about 329 stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Activity:** 335 stars; last push 2026-12-19 (GitHub API for ornladios/ADIOS2, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://adios2.readthedocs.io/en/latest/introduction/introduction.html>, <https://github.com/ornladios/ADIOS2>
 
 ### HDF5: a data format built to last decades
@@ -33,7 +33,7 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** Science data has to stay readable for decades, so newer HDF5 libraries are built to read files written by older ones [INFERRED]. That means code changed today must still open data from the 1990s, while choosing file-format defaults that older readers can still handle [INFERRED].
 - **What you learn:** You learn what long-term compatibility costs in a file format, a lesson that applies to any API or database schema [INFERRED]. ECP's PSIP pilot also used HDF5 to improve its process [KNOWN, see the IDEAS-ECP entry].
 - **Start here:** Read the HDF5 backward/forward compatibility FAQ, then use h5py in Python to write a dataset with attributes and inspect it with h5dump.
-- **Activity:** about 1.0k stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Activity:** 1.0k stars; last push 2026-12-19 (GitHub API for HDFGroup/hdf5, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://www.hdfgroup.org/about-us/>, <https://github.com/HDFGroup/hdf5>
 
 ### Rucio and the Worldwide LHC Computing Grid
@@ -46,5 +46,5 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** Users write declarative 'replication rules' (how many copies, where, for how long) and daemons make reality match, retrying through constant failures of disks and networks worldwide [KNOWN for rules and daemons, INFERRED for failure handling]. In 2018 its catalog already held about 960 million files [KNOWN].
 - **What you learn:** You learn declarative, self-healing system design (like Kubernetes, but for data) and how a catalog stays consistent at billion-file scale [INFERRED]. DUNE, Belle II, LIGO/Virgo and SKA also use it [KNOWN].
 - **Start here:** Read sections 2 and 3 of the Rucio paper (concepts and architecture), then draw the client, server, daemon and database layers and label where a replication rule is enforced.
-- **Activity:** about 322 stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Activity:** 328 stars; last push 2026-12-14 (GitHub API for rucio/rucio, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://ar5iv.labs.arxiv.org/html/1902.09857>, <https://ep-news-wp.web.cern.ch/?p=6782>, <https://wlcg-public.web.cern.ch/>, <https://github.com/rucio/rucio>

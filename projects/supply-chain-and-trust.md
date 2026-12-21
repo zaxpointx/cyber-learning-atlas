@@ -46,7 +46,7 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** It is a direct answer to the famous 'trusting trust' problem, where a compromised compiler could hide a backdoor that never appears in any source code [KNOWN]. Every stage must be small enough for a human to audit, so people wrote assemblers and compilers by hand in hex and in minimal languages [KNOWN]. live-bootstrap goes further, starting from a minimal kernel written in hex0 [KNOWN].
 - **What you learn:** You learn how compilers bootstrap themselves and why a binary seed is a trust decision [INFERRED]. It is one of the deepest supply chain lessons available: how far down you can verify before you must trust something [INFERRED].
 - **Start here:** Read the 2023 Guix blog post on the full-source bootstrap and draw its chain from the 357-byte seed up to GCC, then read the classic 1984 'Reflections on Trusting Trust' lecture it responds to.
-- **Activity:** 784 stars (GitHub page copy 2026-12-12). Push date not checked yet.
+- **Activity:** 788 stars; last push 2026-12-12 (GitHub API for fosslinux/live-bootstrap, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://guix.gnu.org/blog/2023/the-full-source-bootstrap-building-from-source-all-the-way-down/>, <https://github.com/fosslinux/live-bootstrap/>, <https://github.com/fosslinux/live-bootstrap>
 
 ### The Update Framework (TUF) and Uptane
@@ -59,5 +59,5 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** Its design assumes some keys will be stolen and plans for it: trust is split across roles, signatures need a threshold of keys, trust expires unless renewed, and clients never accept files older than ones already seen [KNOWN]. Most people think 'signed update' means safe, and TUF's attack list shows a dozen ways a signed update system still fails [INFERRED].
 - **What you learn:** You learn threat modeling at the level of a whole distribution system, including attacks that need no broken crypto at all, like serving an old but validly signed version [INFERRED]. The Python reference code is written to be a readable guide for implementers [KNOWN].
 - **Start here:** Read the TUF 'Security' page and list each attack in your own words with one real-world example you can find, then read the python-tuf ngclient example that updates from a local test repository.
-- **Activity:** 1.7k stars (GitHub page copy 2026-11-01). Push date not checked yet.
+- **Activity:** 1.7k stars; last push 2026-12-16 (GitHub API for theupdateframework/python-tuf, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://theupdateframework.io/security/>, <https://github.com/theupdateframework/tuf>, <https://github.com/theupdateframework/python-tuf>

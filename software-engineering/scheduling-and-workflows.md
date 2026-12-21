@@ -18,5 +18,5 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** Traditional schedulers think in whole nodes; Flux models resources as a graph (including things like I/O bandwidth) and allows nested Flux instances, each its own scheduler, to handle huge workflows of many small jobs [KNOWN]. Replacing the scheduler of a top supercomputer is like changing a plane's engine in flight [INFERRED].
 - **What you learn:** You learn scheduling, hierarchical design and graph resource models, all relevant to cloud orchestrators like Kubernetes [INFERRED].
 - **Start here:** Pull the fluxrm/flux-core Docker image and run 'flux start --test-size=8' to launch an eight-broker instance on your laptop, then submit a few jobs.
-- **Activity:** about 217 stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Activity:** 221 stars; last push 2026-12-19 (GitHub API for flux-framework/flux-core, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://computing.llnl.gov/projects/flux>, <https://github.com/flux-framework/flux-core>

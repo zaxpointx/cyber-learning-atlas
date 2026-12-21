@@ -46,5 +46,5 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** Its insight is that decades of academic crypto attacks (invalid curves, biased nonces, Bleichenbacher's padding attack) can be turned into ordinary unit tests, so developers do not need to read hundreds of papers [KNOWN]. Its authors stress that passing does not prove a library secure, only that it resists these known attacks [KNOWN].
 - **What you learn:** You learn why 'the math is secure' and 'the code is secure' are different claims, and what edge cases crypto code must reject [INFERRED]. It is a great way to understand attacks by reading the defenses [INFERRED].
 - **Start here:** Pick one JSON file (for example an X25519 or AES-GCM vector file), write a small test that runs your language's standard crypto library against it, and read the 'flags' on any vectors marked invalid.
-- **Activity:** 3.1k stars (GitHub page copy 2026-11-03). Push date not checked yet.
+- **Activity:** 3.2k stars; last push 2026-12-14 (GitHub API for C2SP/wycheproof, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://github.com/C2SP/wycheproof>, <https://security.googleblog.com/2016/12/project-wycheproof.html>

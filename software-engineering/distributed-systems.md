@@ -20,7 +20,7 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** Consensus (getting machines to agree despite crashes and lost messages) is famously subtle, and Raft's whole design goal was understandability [KNOWN]. The etcd library models Raft as a deterministic state machine and leaves network and storage to the user, which makes it testable [KNOWN].
 - **What you learn:** You learn leader election, log replication and safety arguments, which underpin most modern cloud control planes [INFERRED]. Comparing the paper with a production library shows how much engineering sits around a clean algorithm [INFERRED].
 - **Start here:** Play with the RaftScope visualization on raft.github.io, crash the leader, and predict who wins the next election before reading section 5 of the paper.
-- **Activity:** 1.2k stars (GitHub page). Push date not checked yet.
+- **Activity:** 1.2k stars; last push 2026-12-11 (GitHub API for etcd-io/raft, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://raft.github.io/>, <https://github.com/etcd-io/raft>
 
 ### Google's classic systems papers (Spanner, Dapper and peers)
@@ -45,5 +45,5 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** Jepsen runs real software on real clusters, injects network partitions and clock drift, and checks randomly generated operation histories against a model of correct behavior [KNOWN]. Many reports show well-known products failing to deliver the consistency their docs claim [INFERRED].
 - **What you learn:** You learn to read consistency claims with skepticism and to understand terms like linearizable, serializable and snapshot isolation through real failures [INFERRED]. The reports are also a model of clear, evidence-based technical writing [INFERRED].
 - **Start here:** Read one full analysis (the 2025 TigerBeetle report is a good pairing with entry se-tigerbeetle-tiger-style) and list every anomaly name you did not know.
-- **Activity:** 7.5k stars (GitHub page). Push date not checked yet.
+- **Activity:** 7.6k stars; last push 2026-12-17 (GitHub API for jepsen-io/jepsen, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://jepsen.io/analyses>, <https://github.com/jepsen-io/jepsen>

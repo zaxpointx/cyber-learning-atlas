@@ -46,5 +46,5 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** It started as three packages and grew into a federation, so its hardest problem is governance: each package has a point of contact, defined dependencies and CI, and changes must pass tests and review [KNOWN]. It built its own CMake-based system, TriBITS, to manage package-by-package builds and test reporting, and it is retiring its older Epetra stack in favor of Kokkos-based Tpetra [KNOWN].
 - **What you learn:** You see how a giant monorepo of semi-independent libraries stays buildable, and what a large deprecation and migration looks like in practice [INFERRED].
 - **Start here:** Read sections 1 and 2 of the 2025 Trilinos overview paper on arXiv, then sketch its five product areas and the dependency arrow from Tpetra to Kokkos.
-- **Activity:** about 1.4k stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Activity:** 1.5k stars; last push 2026-12-19 (GitHub API for trilinos/Trilinos, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://arxiv.org/html/2503.08126v2>, <https://github.com/trilinos/Trilinos>

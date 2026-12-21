@@ -32,7 +32,7 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** Instead of testing on real infrastructure, Sandia builds emulated copies, links virtual systems to physical hardware, generates workloads and captures data, then treats it like a science experiment [KNOWN]. Uses listed by Sandia include training, deception networks, defense optimization and risk studies [KNOWN].
 - **What you learn:** You learn how cyber ranges are actually built underneath: VM orchestration, virtual networks and repeatable experiments [INFERRED]. It is the research version of a homelab, and the same thinking applies to testing any multi-machine system safely [INFERRED].
 - **Start here:** Read the minimega quickstart in its docs, then on a Linux machine with KVM launch two small VMs on one virtual network and ping between them.
-- **Activity:** 162 stars for minimega (GitHub page). Push date not checked yet.
+- **Activity:** 162 stars for minimega; last push 2026-12-17 (GitHub API for sandia-minimega/minimega, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://www.sandia.gov/emulytics/>, <https://github.com/sandia-minimega/minimega>, <https://sandia-minimega.github.io/minimega/>
 
 ### Shadow Figment: PNNL's physics-aware decoy for control systems

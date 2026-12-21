@@ -21,7 +21,7 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** Before SELinux, mandatory access control mostly lived in separate 'trusted' operating systems with fixed rules; SELinux made the policy itself flexible and loadable in a mainstream OS [KNOWN]. On Android it confines every process, even root, with default deny [KNOWN]. Writing correct policy is famously hard, which is why many admins turn it off [INFERRED].
 - **What you learn:** You learn the difference between discretionary access control (file owners decide) and mandatory access control (a system policy decides), which is a Security+ level idea you can see working [INFERRED]. It is a real case of a spy agency's research ending up in billions of phones [INFERRED].
 - **Start here:** In a Fedora or Rocky Linux VM, run 'getenforce' and 'ls -Z' to see security labels, then read the NSA history article to understand why those labels exist.
-- **Activity:** about 1.7k stars for the userspace repo (GitHub page, read 2026-11-02). Push date not checked yet.
+- **Activity:** 1.7k stars for the userspace repo; last push 2026-12-19 (GitHub API for SELinuxProject/selinux, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://www.govinfo.gov/content/pkg/GPO-TNW-18-2-2009/pdf/GPO-TNW-18-2-2009-3.pdf>, <https://source.android.com/docs/security/features/selinux>, <https://github.com/SELinuxProject/selinux>
 
 ### DARPA HACMS and seL4: the helicopter hackers could not break
@@ -34,7 +34,7 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** Before the work, a red team got into the helicopter's flight computer; afterward, with six weeks and even root access to a camera partition, they stayed trapped in that partition, including on a flight with pilots aboard [KNOWN]. The team on the quadcopter rewrote about 80,000 of 100,000 lines with formal methods [KNOWN]. The researchers are honest that not everything was proven: the whole-system security property and some components remained informal or only type-safe [KNOWN].
 - **What you learn:** You learn the 'seismic retrofit' pattern: run the old system in a VM on a proven kernel, then split it into isolated pieces and rewrite only the critical ones [KNOWN]. This is the clearest real-world proof that isolation by design beats patching bugs one at a time [INFERRED].
 - **Start here:** Read the 'Formally Verified Software in the Real World' paper, then set up the seL4 tutorials in their Docker container and run the hello-world tutorial in QEMU.
-- **Activity:** about 5.8k stars for seL4 (GitHub page, read 2026-10-19). Push date not checked yet.
+- **Activity:** 6.0k stars for seL4; last push 2026-12-14 (GitHub API for seL4/seL4, checked 2026-12-19).
 - **See also:** [seL4 in the software engineering atlas](../software-engineering/operating-systems.md#sel4-the-formally-verified-microkernel) for the kernel itself.
 - **Sources (opened 2026-12-19):** <https://www.darpa.mil/news/resources/case-studies/hacms>, <https://cgi.cse.unsw.edu.au/~ikuz/publications/cacm.18.pdf>, <https://github.com/seL4/seL4>, <https://docs.sel4.systems/Tutorials/setting-up.html>
 
@@ -48,7 +48,7 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** Instead of hunting bugs, researchers filed 117 disambiguating edits against the ISO PDF 2.0 standard itself, and ISO approved 88 [KNOWN]. DARPA reports that automated test and parser generation cut one task from three years of work to one day [KNOWN]. The idea is that a parser generated from a formal format description cannot drift from the spec the way hand code does [KNOWN].
 - **What you learn:** You learn why 'parse, then trust' is the key security boundary in almost every program, and why the spec is often the real bug [INFERRED]. It ties together formal languages from computer science class with practical security [INFERRED].
 - **Start here:** Read DARPA's SafeDocs summary, then open the DaeDaLus user guide and read one of the small example format files (such as the PPM image description) to see what a formal format spec looks like.
-- **Activity:** DaeDaLus about 97 stars (GitHub page, read 2026-10-06). Push date not checked yet.
+- **Activity:** DaeDaLus 99 stars; last push 2026-12-09 (GitHub API for GaloisInc/daedalus, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://www.darpa.mil/news/2023/safedocs>, <https://www.pdfa.org/a-safedocs-update>, <https://github.com/GaloisInc/daedalus>
 
 ### DARPA TRACTOR: Translating All C to Rust, with a public test corpus from MIT Lincoln Laboratory
@@ -61,5 +61,5 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** The goal is not Rust that merely compiles but Rust that a skilled Rust developer would call idiomatic, which is much harder than line by line conversion [KNOWN]. The corpus holds back hidden tests until after each evaluation, uses Falco to watch system calls, and marks undefined-behavior cases so translators are not graded on C code that has no defined meaning [KNOWN]. The public test run lists 340 test cases and 2,628 test vectors [KNOWN].
 - **What you learn:** You learn exactly why memory safety bugs happen in C and what a compiler that refuses unsafe programs buys you [INFERRED]. The corpus is also a model of how to build a fair benchmark for AI coding tools: hidden tests, behavior-based checks and clear rules for undefined behavior [INFERRED].
 - **Start here:** Clone the public test corpus, pick one small test in a B01 synthetic battery, read its C source and its cando_vector.json, and hand-translate it to Rust yourself before ever trying an AI tool.
-- **Activity:** 15 stars (GitHub page, read 2026-09-28). Push date not checked yet.
+- **Activity:** 19 stars; last push 2026-09-14 (GitHub API for DARPA-TRACTOR-Program/PUBLIC-Test-Corpus, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://www.darpa.mil/research/programs/translating-all-c-to-rust>, <https://www.ll.mit.edu/tractor>, <https://github.com/DARPA-TRACTOR-Program/PUBLIC-Test-Corpus/>, <https://github.com/DARPA-TRACTOR-Program/PUBLIC-Test-Corpus>

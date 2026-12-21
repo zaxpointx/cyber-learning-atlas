@@ -19,7 +19,7 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** Instead of teaching a tool, it makes you build fuzzers from scratch, so you write your own grammar fuzzer, input reducer and symbolic fuzzer in plain Python [KNOWN]. It also covers questions most courses skip, such as when to stop fuzzing and how to fuzz in the large [KNOWN].
 - **What you learn:** You come out understanding the ideas behind AFL++, OSS-Fuzz and symbolic tools like angr, not just their flags [INFERRED]. Because the code is small Python, it is ideal reading material for an AI agent or a student building their own test generators [INFERRED].
 - **Start here:** Open the 'Fuzzing: Breaking Things with Random Inputs' chapter as a notebook and run every cell, then do its exercises against a function you wrote.
-- **Activity:** 1.3k stars (GitHub page copy 2026-09-22). Push date not checked yet.
+- **Activity:** 1.3k stars; last push 2026-01-22 (GitHub API for uds-se/fuzzingbook, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://fuzzingbook.org/>, <https://github.com/uds-se/fuzzingbook>
 
 ### Flare-On Challenge (annual reverse engineering contest)

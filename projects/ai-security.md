@@ -18,5 +18,5 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** It treats an AI model like a network service to be scanned, borrowing the structure of tools like Nmap and vulnerability scanners for a target whose 'bugs' are behaviors, not crashes [INFERRED]. Judging whether an answer is a failure is itself hard, so detectors range from keyword matching to trained classifiers [KNOWN].
 - **What you learn:** You learn the main categories of LLM risk and how to build a repeatable evaluation harness, which maps closely onto a self-owned local-model robustness lab [INFERRED]. It shows why AI security testing needs aggregate rates, not single anecdotes [INFERRED].
 - **Start here:** pip install garak, point it at a small local model you own (a Hugging Face or GGUF model on your own machine), run one low-risk probe family such as package hallucination, and read the HTML report.
-- **Activity:** about 9.9k stars (GitHub page copy 2026-11-06). Push date not checked yet.
+- **Activity:** 10.5k stars; last push 2026-12-17 (GitHub API for NVIDIA/garak, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://arxiv.org/html/2406.11036v1>, <https://github.com/NVIDIA/garak>

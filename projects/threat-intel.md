@@ -18,5 +18,5 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** The hard part of threat intelligence is not the software but trust between organizations, and MISP builds that into the platform with sharing groups, distribution levels and taxonomies such as the Traffic Light Protocol [INFERRED]. Warning lists flag indicators that are probably false positives (like big cloud IP ranges), a detail many intel tools miss [INFERRED].
 - **What you learn:** You learn how indicators of compromise are modeled, tagged, correlated and shared, and why context matters more than raw IP lists [INFERRED]. It shows how national CERTs and companies actually cooperate [INFERRED].
 - **Start here:** Run MISP in a local Docker or VM install, create a fake event describing a made-up phishing campaign, tag it with a taxonomy, and see how correlation links it to a second event you add.
-- **Activity:** 6.6k stars, 31k+ commits (GitHub page copy 2026-10-28). Push date not checked yet.
+- **Activity:** 6.8k stars, 31k+ commits; last push 2026-12-18 (GitHub API for MISP/MISP, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://www.misp-project.org/who/>, <https://github.com/MISP/MISP>

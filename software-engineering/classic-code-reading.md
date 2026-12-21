@@ -32,7 +32,7 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** DOOM made fast 3D-looking graphics on 1993 PCs with no GPU, using clever data structures (BSP trees) and fixed-point math [INFERRED]. The code is small enough for one person to read end to end [INFERRED].
 - **What you learn:** You learn performance engineering under tight hardware limits and how a real game loop, renderer and network code fit together [INFERRED].
 - **Start here:** Open linuxdoom-1.10 and trace the main game loop starting from d_main.c, keeping the Black Book's engine chapter beside you. Use a free source port such as Chocolate Doom with the shareware data to run it.
-- **Activity:** 20.0k stars (GitHub page). Push date not checked yet.
+- **Activity:** 20.1k stars; last push 2024-05-24 (GitHub API for id-Software/DOOM, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://github.com/id-Software/DOOM>, <https://fabiensanglard.net/gebbdoom/>
 
 ### TeX and its doubling bug bounty

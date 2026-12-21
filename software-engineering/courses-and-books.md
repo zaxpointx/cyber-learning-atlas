@@ -71,7 +71,7 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** Non-CMU students may use the Gradescope autograder after CMU deadlines if they agree not to publish solutions [KNOWN]. macOS on Apple silicon is supported for development only; grading uses Ubuntu 24.04 [KNOWN].
 - **What you learn:** You learn how a database actually works inside, from pages on disk to transactions, which makes you far better at using any database [INFERRED].
 - **Start here:** Watch the first two lectures, then do Project 0 (C++ Primer) in an Ubuntu VM on your Mac.
-- **Activity:** 5.1k stars (GitHub page). Push date not checked yet.
+- **Activity:** 5.2k stars; last push 2026-11-18 (GitHub API for cmu-db/bustub, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://15445.courses.cs.cmu.edu/fall2025/>, <https://15445.courses.cs.cmu.edu/fall2025/assignments.html>, <https://github.com/cmu-db/bustub>
 
 ### MIT 6.5840 Distributed Systems (labs in Go)

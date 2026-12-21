@@ -18,5 +18,5 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** It turns a written security standard into executable policy code, so 'are we compliant?' becomes a test that runs [KNOWN]. BOD 25-01 cites real compromises caused by misconfigured cloud security controls [KNOWN]. A sister tool, ScubaGoggles, does the same for Google Workspace [KNOWN].
 - **What you learn:** You learn that most cloud breaches are settings, not exotic exploits, and you see policy-as-code with OPA, a skill used far beyond Microsoft [INFERRED]. Running it needs Windows PowerShell 5 and a tenant, but the baselines and Rego files can be read on any machine [KNOWN].
 - **Start here:** Without any tenant, open the ScubaGear repo, read one baseline (for example Exchange Online), then find its matching Rego policy and trace how one 'shall' rule becomes a pass or fail check.
-- **Activity:** about 2.8k stars (GitHub page, read 2026-10-28). Push date not checked yet.
+- **Activity:** 2.9k stars; last push 2026-12-18 (GitHub API for cisagov/ScubaGear, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://github.com/cisagov/ScubaGear>, <https://cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services>, <https://cisa.gov/resources-tools/services/secure-cloud-business-applications-scuba-project>

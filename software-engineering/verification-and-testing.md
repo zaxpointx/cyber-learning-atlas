@@ -32,7 +32,7 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** The simulator models machines, disks and networks and injects connection failures, reboots, slow machines and 'swizzle-clogging' (clogging and unclogging random nodes' network links in random order) [KNOWN]. Tens of thousands of simulations run every night, and the team estimates about one trillion CPU-hours of simulation in total [KNOWN]. Because every run is repeatable from a seed, a one-in-a-billion race condition can be replayed exactly [INFERRED].
 - **What you learn:** This is the origin story of deterministic simulation testing (DST), the idea later adopted by TigerBeetle and the company Antithesis [INFERRED]. You learn why real time, real networks and real threads make distributed bugs unreproducible, and how to design code so they can be swapped for fakes [INFERRED].
 - **Start here:** Read the testing page, then refactor one small program of yours so that time, randomness and I/O all come through one interface you can replace with a seeded fake.
-- **Activity:** 16.8k stars (GitHub page). Push date not checked yet.
+- **Activity:** 16.9k stars; last push 2026-12-19 (GitHub API for apple/foundationdb, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://apple.github.io/foundationdb/testing.html>, <https://github.com/apple/foundationdb>
 
 ### TLA+ and how AWS used formal methods
@@ -45,5 +45,5 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** The DynamoDB replication spec found a data-loss bug whose shortest error trace was 35 high-level steps, far beyond what normal testing would hit [KNOWN]. Engineers from entry level to Principal learned TLA+ and got useful results in 2 to 3 weeks [KNOWN].
 - **What you learn:** You learn to check a design before writing code, and that a few hundred lines of spec can find bugs in billion-user systems [INFERRED]. TLA+ is free with a VS Code extension, so a student can start this week [KNOWN].
 - **Start here:** Read the 2014 AWS paper, install the TLA+ VS Code extension, and model a two-process lock or a bank transfer, then let TLC find the race.
-- **Activity:** 3.1k stars (GitHub page). Push date not checked yet.
+- **Activity:** 3.5k stars; last push 2026-12-16 (GitHub API for tlaplus/tlaplus, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf>, <https://lamport.azurewebsites.net/tla/tla.html>, <https://github.com/tlaplus/tlaplus>

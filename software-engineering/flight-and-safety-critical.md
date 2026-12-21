@@ -19,7 +19,7 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** Components talk only through typed ports and are wired together in a model, then code is auto-generated, so reliability comes from structure rather than discipline alone [KNOWN for ports and code generation, INFERRED for the reliability point]. Ingenuity relied heavily on off-the-shelf cell-phone hardware, an unusual risk trade for a Mars mission [KNOWN].
 - **What you learn:** You learn component architectures, model-driven code generation and unit testing for embedded systems, with a real Mars pedigree [INFERRED].
 - **Start here:** pip install fprime-bootstrap, create a project with fprime-bootstrap project, and complete the official HelloWorld tutorial.
-- **Activity:** about 11.8k stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Activity:** 11.9k stars; last push 2026-12-19 (GitHub API for nasa/fprime, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://fprime.jpl.nasa.gov/overview/>, <https://www.jpl.nasa.gov/news/meet-the-open-source-software-powering-nasas-ingenuity-mars-helicopter/>, <https://github.com/nasa/fprime>
 
 ### NASA core Flight System (cFS)
@@ -32,5 +32,5 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** Flight software cannot be patched by a technician after launch, and the same apps must move across different processors and real-time operating systems, which is why cFS insists on strict layering and a publish/subscribe software bus [KNOWN for layering and bus, INFERRED for the motive]. The repo itself warns the demo bundle is not a flight distribution [KNOWN].
 - **What you learn:** You learn layered architecture, OS abstraction and message-bus design under real-time constraints [INFERRED].
 - **Start here:** Follow the cFS README quick start on a Linux machine or VM: make native_std.prep, install and run core-cpu1, then read the startup messages to see each app register on the software bus.
-- **Activity:** about 1.6k stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Activity:** 1.6k stars; last push 2026-12-19 (GitHub API for nasa/cFS, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://github.com/nasa/cFS>, <https://etd.gsfc.nasa.gov/capabilities/core-flight-system/>

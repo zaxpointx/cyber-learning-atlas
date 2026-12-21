@@ -32,7 +32,7 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** GPU vendors each push their own language, and memory layouts that are fast on a CPU are slow on a GPU, so Kokkos abstracts both where code runs (execution spaces) and where data lives (memory spaces) [KNOWN for spaces, INFERRED for the layout point]. The proof it works: the SCREAM climate model was rewritten in C++ on Kokkos, ran on nearly all of Frontier and won the first Gordon Bell Prize for Climate Modelling [KNOWN].
 - **What you learn:** You learn the core idea behind every portable GPU framework: separate the algorithm from the hardware mapping [INFERRED]. LLNL's RAJA takes a similar approach, so learning Kokkos transfers [INFERRED].
 - **Start here:** Watch Kokkos lecture 1 (Introduction) from the lecture series, then build the hello-world exercise from the kokkos-tutorials repo with the Serial or OpenMP backend on your laptop.
-- **Activity:** about 2.7k stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Activity:** 2.8k stars; last push 2026-12-19 (GitHub API for kokkos/kokkos, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://github.com/kokkos/kokkos>, <https://kokkos.org/projects/kokkos-tutorials/>, <https://github.com/kokkos/kokkos-tutorials/wiki/Kokkos-Lecture-Series>, <https://kokkos.org/blog/gordon-bell-prize-2023/>
 
 ### Legion: data-centric task-based parallel runtime
@@ -45,5 +45,5 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** Unlike MPI, where the programmer moves data by hand, Legion separates correctness from performance: separate 'mapper' code decides which processor runs a task and which memory holds data, and changing the mapper cannot change results [KNOWN]. Building a runtime that tracks data dependencies dynamically across thousands of nodes is a deep systems problem [INFERRED].
 - **What you learn:** You learn a genuinely different mental model of parallel programming (declare data use, let the runtime schedule), which also underlies NVIDIA's Legate [INFERRED].
 - **Start here:** Read the Legion overview page, then the Hello World and Tasks and Futures tutorials, and compare in a few sentences how you would write the same thing in MPI.
-- **Activity:** about 780 stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Activity:** 781 stars; last push 2026-12-18 (GitHub API for StanfordLegion/legion, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://legion.stanford.edu/overview>, <https://legion.stanford.edu/tutorial/hello_world.html>, <https://github.com/StanfordLegion/legion>

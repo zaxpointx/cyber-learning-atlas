@@ -31,5 +31,5 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** It holds a whole zoo of algorithms side by side (lattice, code-based, hash-based, multivariate, isogeny) so you can compare sizes and speeds [KNOWN]. Its maintainers state plainly that it is for research and prototyping, not for protecting sensitive data in production [KNOWN].
 - **What you learn:** Seeing that an ML-KEM key or signature is far larger than an elliptic curve one makes the migration trade-offs real [INFERRED]. It is the practical companion to reading the NIST standards [INFERRED].
 - **Start here:** Install the liboqs-python wrapper in a Python virtual environment, follow its README to generate an ML-KEM key pair and encapsulate a key, and print the sizes of the public key and ciphertext.
-- **Activity:** about 3.1k stars (GitHub page, read 2026-12-02). Push date not checked yet.
+- **Activity:** 3.3k stars; last push 2026-12-18 (GitHub API for open-quantum-safe/liboqs, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://openquantumsafe.org/>, <https://github.com/open-quantum-safe/liboqs>

@@ -50,7 +50,7 @@ You are helping a student learn cybersecurity. This file tells you how to read t
 ## 5. Quality bar
 
 - Quality over quantity. One well-sourced entry beats five thin ones.
-- Re-check activity signals (stars, last commit) when you touch a tool or project entry and update `date_checked`. For GitHub repos: `gh api repos/OWNER/REPO --jq '"\(.stargazers_count) \(.pushed_at)"'`. The first batch of project and software engineering entries (2026-12-19) could not read push dates, so their Activity lines say "Push date not checked yet". Filling those in is a good agent task.
+- Re-check activity signals (stars, last commit) when you touch a tool or project entry and update `date_checked`. For GitHub repos: `gh api repos/OWNER/REPO --jq '"\(.stargazers_count) \(.pushed_at)"'`. Activity lines in `projects/` and `software-engineering/` give stars and the last push date from the GitHub API, with the repo and date checked. `pushed_at` counts a push to any branch, so it shows the repo is alive, not that a release shipped.
 - If a link dies, find the new official location before deleting the entry.
 - Second fact-check: before merging a batch, re-open every new source and confirm each [KNOWN] tag.
 
@@ -63,4 +63,4 @@ You are helping a student learn cybersecurity. This file tells you how to read t
 - "Add three new incidents from 2026 CISA advisories, following section 4."
 - "Search the software engineering atlas for testing, pick one entry and walk me through its Start here step."
 - "Pick a DARPA project from projects/ and explain, in plain words, what problem it solves and how it connects to a technique in techniques/."
-- "Fill in the missing push dates on the Activity lines in projects/ and software-engineering/ using the GitHub API."
+- "Refresh the stars and push dates on the Activity lines in projects/ and software-engineering/ using the GitHub API."

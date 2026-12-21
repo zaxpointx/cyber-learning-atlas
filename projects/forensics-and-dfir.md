@@ -19,7 +19,7 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** It parses dozens of messy file formats and normalizes every event to one clock, so an investigator can see that a download, a registry change and a login happened in the same minute [INFERRED]. Super timelines are huge, so the real skill is filtering, not collecting [INFERRED].
 - **What you learn:** You learn where operating systems and apps leave time evidence, and how investigators reconstruct a story from artifacts [INFERRED]. Reading its parsers is a tour of file formats most people never see [INFERRED].
 - **Start here:** Run the Plaso Docker image against a disk image of a throwaway VM you made yourself, then use psort to export a CSV and find the minute you installed a program.
-- **Activity:** 2.2k stars (GitHub page copy 2026-10-30). Push date not checked yet.
+- **Activity:** 2.2k stars; last push 2026-11-25 (GitHub API for log2timeline/plaso, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://plaso.readthedocs.io/>, <https://github.com/Log2Timeline/plaso>, <https://github.com/log2timeline/plaso>
 
 ### Volatility 3 (memory forensics framework)
@@ -32,5 +32,5 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** It reads an operating system's internal data structures with no help from the running OS, using symbol tables to make sense of raw bytes, so it can see things malware hides from normal tools [KNOWN for symbol tables, INFERRED for the rest]. Windows symbols download automatically, but Linux and Mac tables must be generated for each kernel, which is a real hurdle [KNOWN].
 - **What you learn:** You learn how processes, threads, handles and network connections actually sit in memory, which deepens your OS knowledge as much as your forensics [INFERRED]. It is a core incident-response skill that complements disk and log analysis [INFERRED].
 - **Start here:** pip install volatility3 in a virtual environment, capture memory from a Linux VM you own (or use a public training image from a forensics course), and follow the docs' Linux tutorial to run linux.pslist.
-- **Activity:** 4.4k stars (GitHub page copy 2026-09-22). Push date not checked yet.
+- **Activity:** 4.7k stars; last push 2026-12-18 (GitHub API for volatilityfoundation/volatility3, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://volatility3.readthedocs.io/>, <https://github.com/volatilityfoundation/volatility3/blob/develop/README.md>, <https://github.com/volatilityfoundation/volatility3>

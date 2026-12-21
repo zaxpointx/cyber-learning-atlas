@@ -19,7 +19,7 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** The approach is 'what I cannot create, I do not understand': you rebuild a small version of the real thing [INFERRED]. It is one of the most-starred repositories on GitHub [KNOWN].
 - **What you learn:** You get a menu of projects that each teach one deep system, good for portfolio pieces [INFERRED]. Tutorial quality varies by author, so pick ones from reputable sources [INFERRED].
 - **Start here:** Pick the 'Git' or 'Shell' section and finish one tutorial end to end in a weekend.
-- **Activity:** about 565k stars (GitHub page). Push date not checked yet.
+- **Activity:** 570k stars; last push 2026-11-19 (GitHub API for codecrafters-io/build-your-own-x, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://github.com/codecrafters-io/build-your-own-x>
 
 ### Gossip Glomers distributed systems challenges
@@ -32,5 +32,5 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** Maelstrom routes messages between your nodes, injects failures and checks the results against consistency rules, so you get Jepsen-style testing on a laptop [KNOWN]. It is language agnostic: nodes read and write JSON over standard input and output [KNOWN].
 - **What you learn:** You feel partitions and message loss firsthand and learn why simple designs break, in small steps [INFERRED]. Cost is not stated on the page, but Maelstrom is open source [INFERRED].
 - **Start here:** Install a Java runtime, download a Maelstrom release, and pass challenge 1 (Echo) in Go or Python.
-- **Activity:** 3.7k stars for Maelstrom (GitHub page). Push date not checked yet.
+- **Activity:** 3.8k stars for Maelstrom; last push 2026-07-10 (GitHub API for jepsen-io/maelstrom, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://fly.io/dist-sys/>, <https://github.com/jepsen-io/maelstrom>

@@ -45,5 +45,5 @@ Part of the [software engineering atlas](README.md). Easiest first. Tags: **[KNO
 - **What makes it hard:** Scientific software must be built with a specific compiler, MPI, GPU toolkit and set of options, and two codes on the same machine often need conflicting versions [INFERRED]. Spack treats this as a constraint-solving problem and makes installs non-destructive so many configurations coexist [KNOWN for coexistence, INFERRED for the solver framing].
 - **What you learn:** You learn dependency resolution, build reproducibility and environments far more deeply than pip or npm teach [INFERRED]. Writing a Spack package recipe is a compact lesson in how builds really work [INFERRED].
 - **Start here:** Run the official tutorial container (docker run -it spack/tutorial) and do the 'Basic Installation' and 'Environments' sections of Spack 101.
-- **Activity:** about 5.1k stars per GitHub page copy (Oct to Dec 2026). Push date not checked yet.
+- **Activity:** 5.2k stars; last push 2026-12-18 (GitHub API for spack/spack, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://github.com/spack/spack>, <https://spack-tutorial.readthedocs.io/en/radiuss22/>, <https://e4s.readthedocs.io/en/latest/introduction.html>

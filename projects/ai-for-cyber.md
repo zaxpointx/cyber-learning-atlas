@@ -20,7 +20,7 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** It is one of the few competition systems repackaged to run anywhere from a single laptop to a Kubernetes cluster [KNOWN]. The minimum is still heavy: 8 CPU cores, 16 GB RAM and 100 GB of disk, plus at least one paid LLM API key, and it works best with both OpenAI and Anthropic models [KNOWN]. Targets must be OSS-Fuzz compatible with existing fuzzing harnesses, and ARM64 support is only partial [KNOWN].
 - **What you learn:** Running it end to end on its bundled example teaches you how a real multi-agent security pipeline is deployed, monitored and fed with tasks [INFERRED]. Reading its patch validation step shows how to stop an AI from shipping a fix that compiles but breaks the program [INFERRED].
 - **Start here:** In a Linux VM or Docker Desktop with enough RAM, follow the README to deploy it and send the included example-libpng task, which ships with a known bug for exactly this purpose.
-- **Activity:** about 1.8k stars (GitHub page, read 2026-12-03). Push date not checked yet.
+- **Activity:** 1.8k stars; last push 2026-11-02 (GitHub API for trailofbits/buttercup, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://www.trailofbits.com/buttercup/>, <https://github.com/trailofbits/buttercup>, <https://archive.aicyberchallenge.com/>
 
 ### DARPA AI Cyber Challenge (AIxCC) and its seven open source cyber reasoning systems
@@ -33,7 +33,7 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** In the final, systems found 54 of the planted bugs across 63 challenges and patched 43, and also found 18 real bugs nobody had planted, at about $152 per task and 45 minutes per patch on average [KNOWN]. A follow-up survey paper argues the winner won mainly on stability and accuracy, and that several systems broke down late in the 143-hour run, so engineering mattered as much as clever AI [KNOWN]. A separate WOOT 2026 paper had to build a new framework (OSS-CRS) just to make these systems runnable outside the vanished competition cloud [KNOWN].
 - **What you learn:** You see how fuzzing, static analysis and large language models are wired together into one pipeline that proves a bug and then checks its own patch [INFERRED]. The lessons about penalties for wrong answers, flaky builds and budget limits transfer directly to any AI agent you build, including research projects like a robustness lab [INFERRED].
 - **Start here:** Read the SoK survey paper on arXiv (2602.07666), then open the AIxCC archive site and compare how two finalist teams describe their architecture.
-- **Activity:** 669 stars on the winning Atlantis repo (GitHub page, read 2026-12-08). Push date not checked yet.
+- **Activity:** 671 stars on the winning Atlantis repo; last push 2025-11-25 (GitHub API for Team-Atlanta/aixcc-afc-atlantis, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://darpa.mil/news/2025/aixcc-results>, <https://archive.aicyberchallenge.com/>, <https://arxiv.org/html/2602.07666v1>, <https://www.usenix.org/node/320148>, <https://github.com/Team-Atlanta/aixcc-afc-atlantis>
 
 ### DARPA Cyber Grand Challenge (2016) and its Challenge Binaries
@@ -46,5 +46,5 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** The machines played Capture the Flag against each other with no humans, defending their own code while probing rivals [KNOWN]. The challenge binaries come with two kinds of tests: POLLs (normal behavior that must keep working) and POVs (proofs that a bug exists), which forces any patch to be both safe and correct [KNOWN]. The port's README calls them the best available benchmark for evaluating program analysis tools [KNOWN].
 - **What you learn:** CGC is the direct ancestor of AIxCC, so studying both shows what changed in nine years: symbolic execution and fuzzing then, LLMs on top of them now [INFERRED]. Building the binaries and running only the POLL functional tests teaches test-driven thinking about patches without touching anyone else's system [INFERRED].
 - **Start here:** In a Linux VM, build cb-multios following its README, pick one challenge, read its description, and run its POLL functional tests with tester.py.
-- **Activity:** 545 stars (GitHub page, read 2026-11-01). Push date not checked yet.
+- **Activity:** 545 stars; last push 2023-06-29 (GitHub API for trailofbits/cb-multios, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://www.darpa.mil/news/2016/mayhem-winner-cyber-grand-challenge>, <https://www.github.com/trailofbits/cb-multios>, <https://github.com/trailofbits/cb-multios>

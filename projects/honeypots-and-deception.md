@@ -18,5 +18,5 @@ Part of the [cyber projects atlas](README.md). Easiest first. Tags: **[KNOWN]** 
 - **What makes it unusual:** A good honeypot must be believable enough to keep an intruder typing while being safe enough that nothing they do escapes, which is a deception and containment problem at once [INFERRED]. Its outputs plug into ELK, Splunk, Graylog, Sentinel and others, so it doubles as a detection data source [KNOWN].
 - **What you learn:** You learn SSH internals, how automated brute-force bots behave, and how to turn raw logs into detections [INFERRED]. It is a gentle first step into deception technology [INFERRED].
 - **Start here:** Run 'docker run -p 2222:2222 cowrie/cowrie' on your own laptop, SSH to localhost yourself, type a few commands, then replay your own session with playlog and read cowrie.json. Do not expose it to the internet until you understand the risks and your network owner agrees.
-- **Activity:** 6.6k stars (GitHub page copy 2026-10-19). Push date not checked yet.
+- **Activity:** 6.8k stars; last push 2026-12-17 (GitHub API for cowrie/cowrie, checked 2026-12-19).
 - **Sources (opened 2026-12-19):** <https://docs.cowrie.org/en/stable/README.html>, <https://github.com/cowrie/Cowrie>, <https://github.com/cowrie/cowrie>
