@@ -24,7 +24,7 @@ If your Mac mini has 16 GB of RAM or less, only run two VMs at a time. [INFERRED
 
 1. **Install the VMs.** Create each VM in UTM with the "Virtualize" option (fast, ARM). Avoid "Emulate" (x86), which is much slower on Apple Silicon. [INFERRED from UTM's design]
 2. **Install updates while online.** Leave the network on **Shared Network** at first, run `sudo apt update && sudo apt full-upgrade`, and install what later labs need: `sudo apt install -y openssh-server nmap tcpdump curl git docker.io`.
-3. **Switch to an isolated network for attack labs.** In each VM's settings, set Network Mode to **Host Only**. UTM's docs say Host Only blocks internet (WAN) traffic so the guest can't reach the internet. [KNOWN: UTM network docs] Use **Shared Network** again only when you need to install something.
+3. **Switch to an isolated network for attack labs.** In each VM's settings, set Network Mode to **Host Only**. UTM's docs say Host Only blocks internet (WAN) traffic so the guest can't reach the internet. They also say a Host Only VM can't see your other VMs unless you create a host network and pick the same one in each VM, so do that. [KNOWN: UTM network docs] Use **Shared Network** again only when you need to install something.
 4. **Give each VM a fixed IP** on the host-only subnet if DHCP isn't provided (UTM docs note host networks may not provide DHCP). Write the IPs down in a `lab-notes.md`.
 5. **Test the network.** From `parrot`, `ping` the other two VMs. Then confirm the internet is blocked: `curl -m 5 https://example.com` should fail while in Host Only mode.
 6. **Make a rollback copy.** Shut each VM down and use UTM's Clone option to make a "clean" copy. Before any risky lab, clone again (or restore from the clean copy).

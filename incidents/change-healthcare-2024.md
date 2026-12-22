@@ -26,7 +26,7 @@ Mapping: [INFERRED] our reading of the sources, using ATT&CK v20.1 names. Adviso
 ## Lessons
 
 - Same lesson as Colonial Pipeline, three years later: one internet-facing login without MFA.
-- Companies you buy (acquisitions) bring their old systems and old gaps with them. [INFERRED from the testimony's mention of a legacy server]
+- Companies you buy (acquisitions) bring their old systems and old gaps with them. [INFERRED: our lesson; the written testimony doesn't say this]
 - Nine days between entry and ransomware is a window where good detection could have caught it.
 
 ## Practice it

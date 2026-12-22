@@ -11,7 +11,7 @@ In October 2026, FBI, CISA, the Secret Service and partners warned about SafePay
 ## How they got in and what went wrong
 
 - They get in by stealing or guessing passwords, exploiting edge devices like firewalls and VPNs, and phishing. Named bugs include Cisco ASA/FTD (CVE-2020-3259, CVE-2023-20269), Veeam (CVE-2023-27532, CVE-2024-40711) and SonicWall (CVE-2024-40766). [KNOWN: AA26-293A]
-- They use normal tools (RClone, WinSCP, AnyDesk, TeamViewer) to move data and stay in. [KNOWN: AA26-293A]
+- They use normal tools: RClone and WinSCP to move data out, AnyDesk and TeamViewer to bring ransomware and other software in. [KNOWN: AA26-293A]
 - They stop shadow copies and even factory-reset network storage holding backups before encrypting. [KNOWN: AA26-293A]
 
 ## ATT&CK techniques involved

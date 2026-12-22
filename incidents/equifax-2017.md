@@ -6,13 +6,13 @@
 
 ## What happened
 
-In 2017 attackers broke into Equifax, one of the big credit bureaus, through an online dispute portal and accessed personal information of at least 145.5 million people. [KNOWN: GAO-18-559 summary]
+In 2017 attackers broke into Equifax, one of the big credit bureaus, through an online dispute portal and accessed personal information of at least 145.5 million people. The count later grew to 148 million. [KNOWN: GAO-18-559 summary; House Oversight staff report, December 2018]
 
 ## How they got in and what went wrong
 
 - Equifax's own investigation named four big factors: identification, detection, segmenting of access to databases, and data governance. [KNOWN: GAO-18-559 summary]
-- The way in was a known, already-patched bug in Apache Struts, a web framework, that Equifax hadn't patched on the portal. [INFERRED: widely reported and covered in GAO's full report, which our checker couldn't open; re-check]
-- An expired certificate on a network monitoring device meant encrypted traffic wasn't being inspected, which helped the theft go unnoticed. [INFERRED: same as above; re-check in the full report]
+- The way in was a known, already-patched bug in Apache Struts, a web framework, that Equifax hadn't patched on the portal. [KNOWN: House Oversight staff report]
+- An expired certificate on a network monitoring device meant encrypted traffic went uninspected for 19 months, which helped the theft go unnoticed. [KNOWN: House Oversight staff report]
 
 ## ATT&CK techniques involved
 
@@ -34,6 +34,7 @@ Mapping: [INFERRED] our reading of the sources, using ATT&CK v20.1 names. Adviso
 
 ## Sources
 
+- https://oversight.house.gov/wp-content/uploads/2018/12/Equifax-Report.pdf
 - https://www.gao.gov/products/gao-18-559
 
 Some government sites (like gao.gov) block automated link checkers. If a link fails in CI but opens in a browser, it is fine.

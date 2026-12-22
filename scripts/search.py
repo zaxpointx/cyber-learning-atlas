@@ -4,7 +4,6 @@
 Examples:
   python3 scripts/search.py fuzzing
   python3 scripts/search.py "formal verification" --topic cyber-project
-  python3 scripts/search.py gpu --topic software-engineering --level advanced
   python3 scripts/search.py rust --full          # also search the text of every entry
   python3 scripts/search.py --type project --fit arm-ok --json
 
@@ -29,7 +28,7 @@ def load():
 
 
 def entry_text(row, cache):
-    """The Markdown block for one entry, found by its id (projects and software engineering pages)."""
+    """The Markdown block for one entry, found by its id."""
     path = ROOT / row["path"]
     if path not in cache:
         cache[path] = path.read_text(encoding="utf-8") if path.exists() else ""
@@ -69,7 +68,7 @@ def main():
     ap = argparse.ArgumentParser(description="Search the atlas index.")
     ap.add_argument("words", nargs="*", help="words to look for")
     ap.add_argument("--type", help="technique, defense, incident, report, tool, platform, research, lab, real-world, guide, project")
-    ap.add_argument("--topic", help="topic word, e.g. software-engineering, cyber-project, fuzzing")
+    ap.add_argument("--topic", help="topic word, e.g. cyber-project, fuzzing")
     ap.add_argument("--level", choices=["beginner", "intermediate", "advanced"])
     ap.add_argument("--fit", help="platform_fit, e.g. arm-ok")
     ap.add_argument("--cost", choices=["free", "freemium", "paid"])

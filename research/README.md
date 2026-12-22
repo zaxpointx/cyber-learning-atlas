@@ -4,6 +4,8 @@ Grouped from "read this first" to "deep end". Everything here is free to read wi
 
 **Key takeaway:** read one NIST or CISA guide a month, watch one conference talk a week, and skim CISA advisories as they come out. That habit alone puts you ahead of most entry-level applicants. [INFERRED]
 
+Looking for *where* to find more (national labs, agency GitHub orgs, free university courses, artifact-backed papers)? See the [source map](../sources/README.md).
+
 ## 1. Frameworks and guides (the rulebooks)
 
 | Resource | What it is | Why read it | Level |
@@ -53,7 +55,7 @@ See [incidents/yearly-reports.md](../incidents/yearly-reports.md): Verizon DBIR 
 | Feed | What it is |
 |---|---|
 | [arXiv cs.CR (recent)](https://arxiv.org/list/cs.CR/recent) | New cryptography and security preprints every day. Not peer reviewed yet. |
-| [Google Project Zero blog](https://googleprojectzero.blogspot.com/) | Deep vulnerability research from Google's bug hunting team. Advanced, but amazing to read. |
+| [Google Project Zero blog](https://projectzero.google/) | Deep vulnerability research from Google's bug hunting team. Advanced, but amazing to read. |
 | [Cisco Talos blog](https://blog.talosintelligence.com/) | Threat research, including attacks on network devices. |
 | [Detection Engineering Weekly](https://www.detectionengineering.net/) | A weekly newsletter on writing detections. The web archive is public. |
 

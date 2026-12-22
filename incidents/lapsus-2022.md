@@ -34,6 +34,7 @@ Set up app-based or key-based MFA on your own accounts, then read the CSRB repor
 
 ## Sources
 
+- https://www.cisa.gov/sites/default/files/2023-08/CSRB_Lapsus%24_508c.pdf (the full report, where the facts above are)
 - https://www.cisa.gov/resources-tools/resources/review-attacks-associated-lapsus-and-related-threat-groups-report
 
 Some government sites (like gao.gov) block automated link checkers. If a link fails in CI but opens in a browser, it is fine.

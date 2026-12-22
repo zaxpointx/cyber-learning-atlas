@@ -6,7 +6,7 @@
 
 ## What happened
 
-In May 2026, a contractor uploaded copies of a CISA build and deployment repository, including admin and build credentials and cloud keys, to a personal public GitHub repository. A security researcher found it and it was reported through a journalist. CISA published its own lessons learned in July 2026. [KNOWN: CISA blog post, July 9, 2026]
+In May 2026, CISA learned that a contractor had uploaded copies of a CISA build and deployment repository, including admin and build credentials and cloud keys, to a personal public GitHub repository. A security researcher found it and it was reported through a journalist. CISA published its own lessons learned in July 2026. [KNOWN: CISA blog post, July 9, 2026]
 
 ## How they got in and what went wrong
 
