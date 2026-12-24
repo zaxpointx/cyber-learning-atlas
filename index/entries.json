@@ -1,7 +1,7 @@
 {
   "name": "cyber-learning-atlas index",
   "description": "Every entry in the repo with type, topic, level, source URL and date checked. Generated from entries.csv.",
-  "count": 158,
+  "count": 234,
   "entries": [
     {
       "id": "attack-t1595",
@@ -365,8 +365,8 @@
       "url": "https://attack.mitre.org/techniques/T1685/",
       "path": "techniques/README.md",
       "tag": "KNOWN",
-      "date_checked": "2026-11-22",
-      "summary": "Turning off antivirus, logging or security agents. New ID in ATT&CK v20 (it replaces the old T1562.001)."
+      "date_checked": "2026-12-22",
+      "summary": "Turning off antivirus, logging or security agents. New ID since ATT&CK v19 (it replaces the old T1562 and T1562.001)."
     },
     {
       "id": "attack-t1195",
@@ -1215,10 +1215,10 @@
       "cost": "free",
       "license": "n/a",
       "platform_fit": "n/a",
-      "url": "https://www.verizon.com/about/news/breach-industry-wide-dbir-finds",
+      "url": "https://www.verizon.com/business/resources/T1/reports/2026-dbir-data-breach-investigations-report.pdf",
       "path": "incidents/yearly-reports.md",
       "tag": "KNOWN",
-      "date_checked": "2026-11-22",
+      "date_checked": "2026-12-22",
       "summary": "Vulnerability exploitation became the top initial access vector (31%); only 26% of KEV vulns fully remediated."
     },
     {
@@ -1269,8 +1269,8 @@
       "url": "https://nmap.org/book/man-legal.html",
       "path": "tools/README.md",
       "tag": "KNOWN",
-      "date_checked": "2026-11-22",
-      "summary": "Finds hosts and open ports on a network and guesses what services are running. GitHub: nmap/nmap, 14.1k stars, last push 2026-11-22."
+      "date_checked": "2026-12-22",
+      "summary": "Finds hosts and open ports on a network and guesses what services are running. GitHub: nmap/nmap, 14.1k stars, last push 2026-11-22. Debian has an arm64 package; the official macOS installer is x86-64 only."
     },
     {
       "id": "tool-zeek",
@@ -1316,11 +1316,11 @@
       "level": "advanced",
       "cost": "free",
       "license": "Apache-2.0",
-      "platform_fit": "unknown",
+      "platform_fit": "arm-ok",
       "url": "https://arkime.com/",
       "path": "tools/README.md",
       "tag": "KNOWN",
-      "date_checked": "2026-11-22",
+      "date_checked": "2026-12-22",
       "summary": "Stores full packet capture at scale and lets you search sessions in a web UI. GitHub: arkime/arkime, 7.6k stars, last push 2026-11-22."
     },
     {
@@ -1333,12 +1333,12 @@
       ],
       "level": "intermediate",
       "cost": "free",
-      "license": "GPL-2.0 (mostly)",
+      "license": "GPL-2.0, with the engine under AGPL-3.0",
       "platform_fit": "arm-ok",
       "url": "https://documentation.wazuh.com/current/index.html",
       "path": "tools/README.md",
       "tag": "KNOWN",
-      "date_checked": "2026-11-22",
+      "date_checked": "2026-12-22",
       "summary": "Free SIEM and host security: collects logs, checks file integrity, flags known-bad behavior, has a dashboard. GitHub: wazuh/wazuh, 17.9k stars, last push 2026-11-21."
     },
     {
@@ -1437,12 +1437,12 @@
       ],
       "level": "intermediate",
       "cost": "free",
-      "license": "Mixed (GPL-2.0 and Elastic License 2.0 parts)",
+      "license": "Elastic License 2.0 (source-available); bundled tools keep their own licenses",
       "platform_fit": "x86-only",
-      "url": "https://docs.securityonion.net/en/2.4/hardware.html",
+      "url": "https://securityonion.net/docs/hardware",
       "path": "tools/README.md",
       "tag": "KNOWN",
-      "date_checked": "2026-11-22",
+      "date_checked": "2026-12-22",
       "summary": "A full free SOC in a box: Zeek, Suricata, Elastic and case management bundled together. GitHub: Security-Onion-Solutions/securityonion, 5.0k stars, last push 2026-11-20."
     },
     {
@@ -1493,8 +1493,8 @@
       "url": "https://yara.readthedocs.io/",
       "path": "tools/README.md",
       "tag": "KNOWN",
-      "date_checked": "2026-11-22",
-      "summary": "Describes files by patterns so you can find matching files. Used widely in malware research. GitHub: VirusTotal/yara, 10.1k stars, last push 2026-10-27."
+      "date_checked": "2026-12-22",
+      "summary": "Describes files by patterns so you can find matching files. Used widely in malware research. GitHub: VirusTotal/yara, 10.1k stars, last push 2026-10-27. Now in maintenance mode; YARA-X is the successor."
     },
     {
       "id": "tool-elastic-detection-rules",
@@ -1574,11 +1574,11 @@
       "level": "intermediate",
       "cost": "free",
       "license": "GPL-2.0 (scanner)",
-      "platform_fit": "unknown",
+      "platform_fit": "arm-partial",
       "url": "https://greenbone.github.io/docs/latest/",
       "path": "tools/README.md",
       "tag": "KNOWN",
-      "date_checked": "2026-11-22",
+      "date_checked": "2026-12-22",
       "summary": "Scans machines for known vulnerabilities and misconfigurations. GitHub: greenbone/openvas-scanner, 5.0k stars, last push 2026-11-20."
     },
     {
@@ -1749,8 +1749,8 @@
       "url": "https://learn.cylabacademy.org/",
       "path": "practice/README.md",
       "tag": "KNOWN",
-      "date_checked": "2026-11-22",
-      "summary": "Carnegie Mellon's free platform; picoCTF.org became CyLab Security Academy on 2026-05-08."
+      "date_checked": "2026-12-22",
+      "summary": "Carnegie Mellon's free platform; picoCTF.org is now CyLab Security Academy, and picoCTF logins made before 2026-05-08 still work."
     },
     {
       "id": "platform-tryhackme",
@@ -2410,10 +2410,10 @@
       "cost": "free",
       "license": "n/a",
       "platform_fit": "web",
-      "url": "https://googleprojectzero.blogspot.com/",
+      "url": "https://projectzero.google/",
       "path": "research/README.md",
       "tag": "KNOWN",
-      "date_checked": "2026-11-22",
+      "date_checked": "2026-12-22",
       "summary": "Google Project Zero blog"
     },
     {
@@ -2706,6 +2706,23 @@
       "summary": "make sure your own GitHub repos (and your AI agents) never leak keys, and learn to check software you install."
     },
     {
+      "id": "lab-13",
+      "type": "lab",
+      "title": "Lab 13: Build a login, break it, fix it",
+      "topic": [
+        "hands-on"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MIT",
+      "platform_fit": "arm-ok",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+      "path": "labs/13-build-break-fix-a-login.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "take a working but badly built login, prove 8 ways in, and close them one at a time with a checker that attacks your version."
+    },
+    {
       "id": "realworld-ornl-y12",
       "type": "real-world",
       "title": "Real world layer: ORNL and Y-12",
@@ -2722,6 +2739,1481 @@
       "tag": "INFERRED",
       "date_checked": "2026-11-22",
       "summary": "Maps each topic here to ORNL and Y-12 public work in the ORNL atlas."
+    },
+    {
+      "id": "se-chromium-site-isolation",
+      "type": "project",
+      "title": "Chromium Site Isolation and security architecture",
+      "topic": [
+        "cyber-project",
+        "secure-platforms",
+        "browser-security",
+        "sandboxing"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "BSD-3-Clause (Chromium)",
+      "platform_fit": "web",
+      "url": "https://www.chromium.org/Home/chromium-security/site-isolation/",
+      "path": "projects/secure-platforms-and-hardware.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "How Chrome re-architected so different sites get different processes, work that Spectre made urgent, with public design docs and a USENIX paper."
+    },
+    {
+      "id": "proj-buttercup-crs",
+      "type": "project",
+      "title": "Buttercup, the second place AIxCC cyber reasoning system you can run on one machine",
+      "topic": [
+        "cyber-project",
+        "ai-for-cyber",
+        "ai-agents",
+        "fuzzing",
+        "automated-patching",
+        "kubernetes"
+      ],
+      "level": "advanced",
+      "cost": "freemium",
+      "license": "AGPL-3.0",
+      "platform_fit": "arm-partial",
+      "url": "https://www.trailofbits.com/buttercup/",
+      "path": "projects/ai-for-cyber.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "Trail of Bits' open source AI bug finder and patcher from DARPA AIxCC, runnable on one strong machine with your own LLM keys."
+    },
+    {
+      "id": "proj-darpa-aixcc",
+      "type": "project",
+      "title": "DARPA AI Cyber Challenge (AIxCC) and its seven open source cyber reasoning systems",
+      "topic": [
+        "cyber-project",
+        "ai-for-cyber",
+        "ai-agents",
+        "fuzzing",
+        "automated-patching",
+        "competitions"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "varies by team (Atlantis LICENSE file is GPL-3.0 though its README says MIT; Buttercup is AGPL-3.0)",
+      "platform_fit": "web",
+      "url": "https://darpa.mil/news/2025/aixcc-results",
+      "path": "projects/ai-for-cyber.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "DARPA's 2025 contest where AI systems found and patched real bugs on their own; all seven finalist systems are now open source."
+    },
+    {
+      "id": "proj-darpa-cgc",
+      "type": "project",
+      "title": "DARPA Cyber Grand Challenge (2016) and its Challenge Binaries",
+      "topic": [
+        "cyber-project",
+        "ai-for-cyber",
+        "autonomous-cyber",
+        "program-analysis",
+        "benchmarks",
+        "history"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "MIT (cb-multios port)",
+      "platform_fit": "arm-partial",
+      "url": "https://www.darpa.mil/news/2016/mayhem-winner-cyber-grand-challenge",
+      "path": "projects/ai-for-cyber.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "DARPA's 2016 machine-vs-machine hacking contest; its vulnerable test programs remain a top benchmark for analysis tools."
+    },
+    {
+      "id": "proj-aflplusplus",
+      "type": "project",
+      "title": "AFL++ (community-maintained coverage-guided fuzzer)",
+      "topic": [
+        "cyber-project",
+        "fuzzing-and-bug-finding",
+        "fuzzing",
+        "coverage",
+        "instrumentation",
+        "memory-safety"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "AGPL-3.0-or-later (some files Apache-2.0)",
+      "platform_fit": "arm-ok",
+      "url": "https://github.com/AFLplusplus/AFLplusplus",
+      "path": "projects/fuzzing-and-bug-finding.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "The leading community fuzzer, packing LLVM, QEMU, FRIDA and Unicorn modes for finding bugs in your own code."
+    },
+    {
+      "id": "proj-codeql",
+      "type": "project",
+      "title": "CodeQL (query code like a database to find bug variants)",
+      "topic": [
+        "cyber-project",
+        "fuzzing-and-bug-finding",
+        "static-analysis",
+        "taint-tracking",
+        "variant-analysis",
+        "secure-code-review"
+      ],
+      "level": "intermediate",
+      "cost": "freemium",
+      "license": "Queries and libraries MIT; CLI under GitHub CodeQL Terms (free on public repositories)",
+      "platform_fit": "arm-ok",
+      "url": "https://codeql.github.com/docs/codeql-overview/about-codeql",
+      "path": "projects/fuzzing-and-bug-finding.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "GitHub's code-as-database engine for writing queries that look for variants of a known bug."
+    },
+    {
+      "id": "proj-oss-fuzz",
+      "type": "project",
+      "title": "OSS-Fuzz and ClusterFuzz (continuous fuzzing for open source)",
+      "topic": [
+        "cyber-project",
+        "fuzzing-and-bug-finding",
+        "fuzzing",
+        "sanitizers",
+        "vulnerability-disclosure",
+        "ci"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "Apache-2.0",
+      "platform_fit": "arm-partial",
+      "url": "https://google.github.io/oss-fuzz/",
+      "path": "projects/fuzzing-and-bug-finding.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Google's always-on fuzzing service for about 1,000 open source projects, with over 13,000 vulnerabilities it helped find and fix."
+    },
+    {
+      "id": "proj-syzkaller-syzbot",
+      "type": "project",
+      "title": "syzkaller and syzbot (kernel fuzzing with a public bug dashboard)",
+      "topic": [
+        "cyber-project",
+        "fuzzing-and-bug-finding",
+        "kernel",
+        "fuzzing",
+        "operating-systems",
+        "bisection"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "Apache-2.0",
+      "platform_fit": "arm-partial",
+      "url": "https://lpc.events/event/17/contributions/1521/attachments/1272/2698/LPC%2723_%20Syzbot_%207%20years%20of%20continuous%20kernel%20fuzzing.pdf",
+      "path": "projects/fuzzing-and-bug-finding.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "Google's kernel fuzzer and its bot, which has filed thousands of Linux bugs on a public dashboard with reproducers."
+    },
+    {
+      "id": "proj-angr",
+      "type": "project",
+      "title": "angr (binary analysis and symbolic execution framework)",
+      "topic": [
+        "cyber-project",
+        "binary-analysis",
+        "symbolic-execution",
+        "reverse-engineering",
+        "program-analysis",
+        "python"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "BSD-2-Clause",
+      "platform_fit": "arm-ok",
+      "url": "https://github.com/angr/angr",
+      "path": "projects/binary-analysis.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "UC Santa Barbara's Python framework for taking apart compiled programs with symbolic execution."
+    },
+    {
+      "id": "proj-cyberchef",
+      "type": "project",
+      "title": "CyberChef, GCHQ's 'Cyber Swiss Army Knife' in a browser tab",
+      "topic": [
+        "cyber-project",
+        "reverse-engineering",
+        "encoding",
+        "data-analysis",
+        "ctf",
+        "gchq"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "Apache-2.0",
+      "platform_fit": "web",
+      "url": "https://github.com/gchq/CyberChef",
+      "path": "projects/reverse-engineering.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "GCHQ's browser tool for decoding, encrypting and parsing data by chaining simple operations into recipes."
+    },
+    {
+      "id": "proj-ghidra",
+      "type": "project",
+      "title": "Ghidra, the NSA's open source reverse engineering suite",
+      "topic": [
+        "cyber-project",
+        "reverse-engineering",
+        "decompilers",
+        "binary-analysis",
+        "nsa"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "Apache-2.0",
+      "platform_fit": "arm-partial",
+      "url": "https://github.com/NationalSecurityAgency/ghidra",
+      "path": "projects/reverse-engineering.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "NSA's free reverse engineering suite; its SLEIGH and p-code design lets one decompiler handle many processors."
+    },
+    {
+      "id": "proj-nsa-selinux",
+      "type": "project",
+      "title": "SELinux, the NSA research project that ships in Android and most Linux servers",
+      "topic": [
+        "cyber-project",
+        "formal-methods-and-secure-by-construction",
+        "access-control",
+        "linux",
+        "android",
+        "history"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "Varies by component (GPL-2.0 tools, LGPL-2.1 libsepol, public domain libselinux)",
+      "platform_fit": "arm-ok",
+      "url": "https://www.govinfo.gov/content/pkg/GPO-TNW-18-2-2009/pdf/GPO-TNW-18-2-2009-3.pdf",
+      "path": "projects/formal-methods-and-secure-by-construction.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "NSA research released in 2000 that brought mandatory access control into Linux and now protects every Android phone."
+    },
+    {
+      "id": "proj-hacms-sel4",
+      "type": "project",
+      "title": "DARPA HACMS and seL4: the helicopter hackers could not break",
+      "topic": [
+        "cyber-project",
+        "formal-methods-and-secure-by-construction",
+        "formal-verification",
+        "microkernels",
+        "isolation",
+        "drones"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "GPL-2.0 kernel, BSD-2-Clause user-level code",
+      "platform_fit": "arm-partial",
+      "url": "https://www.darpa.mil/news/resources/case-studies/hacms",
+      "path": "projects/formal-methods-and-secure-by-construction.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "DARPA program that used the mathematically proven seL4 kernel to make a Boeing helicopter that its red team could not take over."
+    },
+    {
+      "id": "proj-darpa-safedocs",
+      "type": "project",
+      "title": "DARPA SafeDocs: making file formats like PDF safe to parse",
+      "topic": [
+        "cyber-project",
+        "formal-methods-and-secure-by-construction",
+        "parsers",
+        "langsec",
+        "pdf",
+        "file-formats"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "varies by tool (DaeDaLus is BSD-3-Clause)",
+      "platform_fit": "arm-partial",
+      "url": "https://www.darpa.mil/news/2023/safedocs",
+      "path": "projects/formal-methods-and-secure-by-construction.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "DARPA program that went after document security at the source by formalizing parts of the PDF spec and generating safer parsers."
+    },
+    {
+      "id": "proj-darpa-tractor",
+      "type": "project",
+      "title": "DARPA TRACTOR: Translating All C to Rust, with a public test corpus from MIT Lincoln Laboratory",
+      "topic": [
+        "cyber-project",
+        "formal-methods-and-secure-by-construction",
+        "memory-safety",
+        "rust",
+        "c",
+        "benchmarks"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "MIT (test corpus)",
+      "platform_fit": "arm-partial",
+      "url": "https://www.darpa.mil/research/programs/translating-all-c-to-rust",
+      "path": "projects/formal-methods-and-secure-by-construction.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "DARPA program that aims to auto-translate C into safe, idiomatic Rust, with an MIT Lincoln Lab test corpus anyone can download."
+    },
+    {
+      "id": "proj-reproducible-builds",
+      "type": "project",
+      "title": "Reproducible Builds",
+      "topic": [
+        "cyber-project",
+        "supply-chain-and-trust",
+        "build-systems",
+        "supply-chain",
+        "verification",
+        "linux-distributions"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "arm-ok",
+      "url": "https://reproducible-builds.org/",
+      "path": "projects/supply-chain-and-trust.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "A movement to make builds bit-for-bit repeatable so anyone can check a binary matches its source."
+    },
+    {
+      "id": "proj-sigstore",
+      "type": "project",
+      "title": "Sigstore (keyless code signing with a public transparency log)",
+      "topic": [
+        "cyber-project",
+        "supply-chain-and-trust",
+        "code-signing",
+        "transparency-logs",
+        "supply-chain",
+        "pki"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "Apache-2.0 (cosign)",
+      "platform_fit": "arm-ok",
+      "url": "https://docs.sigstore.dev/",
+      "path": "projects/supply-chain-and-trust.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Sign software with your login instead of a long-lived key, with every signature recorded in a public log."
+    },
+    {
+      "id": "proj-bootstrappable-builds",
+      "type": "project",
+      "title": "Bootstrappable Builds and the full-source bootstrap (live-bootstrap, stage0)",
+      "topic": [
+        "cyber-project",
+        "supply-chain-and-trust",
+        "compilers",
+        "trusting-trust",
+        "supply-chain",
+        "bootstrapping"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "Free software, per-file (REUSE)",
+      "platform_fit": "arm-partial",
+      "url": "https://guix.gnu.org/blog/2023/the-full-source-bootstrap-building-from-source-all-the-way-down/",
+      "path": "projects/supply-chain-and-trust.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Rebuilding a Linux system from source, starting from a 357-byte seed, to answer the trusting-trust compiler problem."
+    },
+    {
+      "id": "proj-tuf",
+      "type": "project",
+      "title": "The Update Framework (TUF) and Uptane",
+      "topic": [
+        "cyber-project",
+        "supply-chain-and-trust",
+        "software-updates",
+        "threat-modeling",
+        "key-management",
+        "automotive"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "MIT or Apache-2.0 (dual)",
+      "platform_fit": "arm-ok",
+      "url": "https://theupdateframework.io/security/",
+      "path": "projects/supply-chain-and-trust.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "A spec for update systems that stay safe even after some signing keys are stolen, also used in cars."
+    },
+    {
+      "id": "proj-nist-pqc",
+      "type": "project",
+      "title": "NIST post-quantum cryptography standards (FIPS 203, 204, 205)",
+      "topic": [
+        "cyber-project",
+        "cryptography",
+        "post-quantum",
+        "standards",
+        "nist"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+      "path": "projects/cryptography.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "NIST's 2024 standards for encryption and signatures that resist quantum computers, chosen through an eight-year open contest."
+    },
+    {
+      "id": "proj-open-quantum-safe",
+      "type": "project",
+      "title": "Open Quantum Safe (liboqs): try post-quantum crypto in real code",
+      "topic": [
+        "cyber-project",
+        "cryptography",
+        "post-quantum",
+        "libraries",
+        "benchmarking"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "MIT",
+      "platform_fit": "arm-ok",
+      "url": "https://openquantumsafe.org/",
+      "path": "projects/cryptography.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "Open source library for experimenting with post-quantum encryption and signatures, including NIST's new standards."
+    },
+    {
+      "id": "proj-certificate-transparency",
+      "type": "project",
+      "title": "Certificate Transparency (public logs of every web certificate)",
+      "topic": [
+        "cyber-project",
+        "cryptography-and-protocols",
+        "pki",
+        "merkle-trees",
+        "tls",
+        "transparency-logs"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "Apache-2.0 for Google's Go code (asn1 and x509 folders BSD-style)",
+      "platform_fit": "web",
+      "url": "https://certificate.transparency.dev/howctworks/",
+      "path": "projects/cryptography-and-protocols.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Public append-only logs of web certificates that make a rogue certificate much harder to hide."
+    },
+    {
+      "id": "proj-wireguard",
+      "type": "project",
+      "title": "WireGuard (small, formally verified VPN protocol)",
+      "topic": [
+        "cyber-project",
+        "cryptography-and-protocols",
+        "vpn",
+        "protocol-design",
+        "formal-verification",
+        "noise-protocol"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "GPL-2.0 for the Linux module",
+      "platform_fit": "arm-ok",
+      "url": "https://www.ndss-symposium.org/wp-content/uploads/2017/09/ndss2017_04A-3_Donenfeld_paper.pdf",
+      "path": "projects/cryptography-and-protocols.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "A VPN whose Linux code was under 4,000 lines in its 2017 paper, with machine-checked protocol proofs and no cipher negotiation."
+    },
+    {
+      "id": "proj-wycheproof",
+      "type": "project",
+      "title": "Project Wycheproof (test vectors that catch crypto library bugs)",
+      "topic": [
+        "cyber-project",
+        "cryptography-and-protocols",
+        "cryptography",
+        "test-vectors",
+        "implementation-bugs",
+        "unit-testing"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "Apache-2.0",
+      "platform_fit": "arm-ok",
+      "url": "https://github.com/C2SP/wycheproof",
+      "path": "projects/cryptography-and-protocols.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "Thousands of crypto test vectors that turned famous attacks into unit tests and found 40+ library bugs."
+    },
+    {
+      "id": "proj-qubes-os",
+      "type": "project",
+      "title": "Qubes OS (security by compartmentalization)",
+      "topic": [
+        "cyber-project",
+        "secure-platforms-and-hardware",
+        "virtualization",
+        "isolation",
+        "xen",
+        "endpoint-security"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "GPL-2.0 unless a component says otherwise",
+      "platform_fit": "x86-only",
+      "url": "https://doc.qubes-os.org/en/r4.3/developer/system/security-design-goals.html",
+      "path": "projects/secure-platforms-and-hardware.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "A desktop OS that runs activities in separate Xen VMs to keep one hacked app away from the rest."
+    },
+    {
+      "id": "proj-cheri",
+      "type": "project",
+      "title": "CHERI and Morello (capability hardware for memory safety)",
+      "topic": [
+        "cyber-project",
+        "secure-platforms-and-hardware",
+        "memory-safety",
+        "computer-architecture",
+        "capabilities",
+        "compartmentalization"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "Mixed open source (CheriBSD is BSD-style)",
+      "platform_fit": "arm-partial",
+      "url": "https://www.cl.cam.ac.uk/research/security/ctsrd/cheri/cheri-morello-software.html",
+      "path": "projects/secure-platforms-and-hardware.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Cambridge and Arm's hardware that blocks the use of out-of-bounds pointers, runnable in an emulator."
+    },
+    {
+      "id": "proj-attack-evaluations",
+      "type": "project",
+      "title": "MITRE ATT&CK Evaluations: public, unranked tests of security products against emulated adversaries",
+      "topic": [
+        "cyber-project",
+        "network-defense-platforms",
+        "detection-testing",
+        "edr",
+        "adversary-emulation",
+        "benchmarks"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://www.mitre.org/news-insights/news-release/mitre-attck-evaluations-advance-cloud-security-and-counter-espionage",
+      "path": "projects/network-defense-platforms.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "MITRE's public, unranked tests of security products against realistic emulated intrusions, with all results published."
+    },
+    {
+      "id": "proj-cisa-scubagear",
+      "type": "project",
+      "title": "ScubaGear and the SCuBA baselines: Microsoft 365 security written as policy code",
+      "topic": [
+        "cyber-project",
+        "cloud-and-identity",
+        "cloud-security",
+        "policy-as-code",
+        "microsoft-365",
+        "compliance"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "CC0-1.0",
+      "platform_fit": "arm-partial",
+      "url": "https://github.com/cisagov/ScubaGear",
+      "path": "projects/cloud-and-identity.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "CISA's tool that checks Microsoft 365 settings against federal baselines using Rego policy code; mandated for federal civilian agencies."
+    },
+    {
+      "id": "proj-plaso",
+      "type": "project",
+      "title": "Plaso / log2timeline (super timelines for forensics)",
+      "topic": [
+        "cyber-project",
+        "forensics-and-dfir",
+        "timeline-analysis",
+        "digital-forensics",
+        "file-formats",
+        "incident-response"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "Apache-2.0",
+      "platform_fit": "arm-ok",
+      "url": "https://plaso.readthedocs.io/",
+      "path": "projects/forensics-and-dfir.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "Turns a disk image's scattered timestamps into one merged timeline investigators can read."
+    },
+    {
+      "id": "proj-volatility3",
+      "type": "project",
+      "title": "Volatility 3 (memory forensics framework)",
+      "topic": [
+        "cyber-project",
+        "forensics-and-dfir",
+        "memory-forensics",
+        "incident-response",
+        "operating-systems",
+        "python"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "Volatility Software License (VSL)",
+      "platform_fit": "arm-ok",
+      "url": "https://volatility3.readthedocs.io/",
+      "path": "projects/forensics-and-dfir.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "The standard open source tool for reconstructing what a computer was doing from a RAM capture."
+    },
+    {
+      "id": "proj-misp",
+      "type": "project",
+      "title": "MISP (open threat intelligence sharing platform)",
+      "topic": [
+        "cyber-project",
+        "threat-intel",
+        "threat-intelligence",
+        "ioc-sharing",
+        "cert",
+        "data-models"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "AGPL-3.0",
+      "platform_fit": "arm-partial",
+      "url": "https://www.misp-project.org/who/",
+      "path": "projects/threat-intel.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "The open platform CERTs and companies use to share threat indicators with trust controls built in."
+    },
+    {
+      "id": "proj-cowrie",
+      "type": "project",
+      "title": "Cowrie (SSH and Telnet honeypot)",
+      "topic": [
+        "cyber-project",
+        "honeypots-and-deception",
+        "honeypots",
+        "deception",
+        "ssh",
+        "logging"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "BSD-3-Clause",
+      "platform_fit": "arm-ok",
+      "url": "https://docs.cowrie.org/en/stable/README.html",
+      "path": "projects/honeypots-and-deception.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "A Python honeypot that fakes an SSH shell and records everything an intruder types."
+    },
+    {
+      "id": "proj-nsa-codebreaker",
+      "type": "project",
+      "title": "NSA Codebreaker Challenge: a months-long, mission-style reverse engineering challenge for U.S. students",
+      "topic": [
+        "cyber-project",
+        "deception-and-ranges",
+        "ctf",
+        "reverse-engineering",
+        "students",
+        "nsa"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://nsa-codebreaker.org/home",
+      "path": "projects/deception-and-ranges.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "NSA's yearly long-form challenge for U.S. students: seven escalating tasks of reverse engineering and analysis in one story."
+    },
+    {
+      "id": "proj-garak",
+      "type": "project",
+      "title": "garak (LLM vulnerability scanner for your own models)",
+      "topic": [
+        "cyber-project",
+        "ai-security",
+        "llm-security",
+        "red-teaming",
+        "evaluation",
+        "ai-safety"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "Apache-2.0",
+      "platform_fit": "arm-ok",
+      "url": "https://arxiv.org/html/2406.11036v1",
+      "path": "projects/ai-security.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "NVIDIA's open scanner that tests your own language models for injection, leakage and other weaknesses."
+    },
+    {
+      "id": "proj-asd-essential-eight",
+      "type": "guide",
+      "title": "Australia's Essential Eight: eight controls with a maturity ladder",
+      "topic": [
+        "cyber-project",
+        "government-practice-guides",
+        "hardening",
+        "maturity-models",
+        "small-business",
+        "australia"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "CC BY 4.0",
+      "platform_fit": "web",
+      "url": "https://www.cyber.gov.au/sites/default/files/2026-10/Essential%20Eight%20explained%20%28November%202023%29.pdf",
+      "path": "projects/government-practice-guides.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Australia's eight prioritized security controls with maturity levels, a compact checklist aimed at common attacks."
+    },
+    {
+      "id": "proj-nccoe-zero-trust",
+      "type": "guide",
+      "title": "NIST SP 1800-35: 19 real zero trust architectures built in a lab",
+      "topic": [
+        "cyber-project",
+        "government-practice-guides",
+        "zero-trust",
+        "architecture",
+        "identity",
+        "nist"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://nist.gov/news-events/news/2025/06/nist-offers-19-ways-build-zero-trust-architectures",
+      "path": "projects/government-practice-guides.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "NIST's lab-built record of 19 working zero trust designs, with configs and test results, from 24 vendors over four years."
+    },
+    {
+      "id": "proj-fuzzing-book",
+      "type": "guide",
+      "title": "The Fuzzing Book (free interactive textbook on automated testing)",
+      "topic": [
+        "cyber-project",
+        "learning-challenges",
+        "fuzzing",
+        "software-testing",
+        "python",
+        "symbolic-execution"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "Code MIT, text CC BY-NC-SA 4.0",
+      "platform_fit": "web",
+      "url": "https://fuzzingbook.org/",
+      "path": "projects/learning-challenges.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-19",
+      "summary": "A free, runnable Python textbook that has you build your own fuzzers, from random to symbolic."
+    },
+    {
+      "id": "proj-flare-on",
+      "type": "guide",
+      "title": "Flare-On Challenge (reverse engineering contest archive)",
+      "topic": [
+        "cyber-project",
+        "learning-challenges",
+        "reverse-engineering",
+        "ctf",
+        "malware-analysis",
+        "windows"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "arm-partial",
+      "url": "https://flare-on.com/",
+      "path": "projects/learning-challenges.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Mandiant's free reverse engineering contest, run yearly from 2014 to 2026; the past puzzles and official solutions are still up."
+    },
+    {
+      "id": "project-ssvc-vulnrichment",
+      "type": "project",
+      "title": "SSVC (CERT/CC) and Vulnrichment (CISA)",
+      "topic": [
+        "vulnerability-management"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "CC0-1.0 (Vulnrichment); MIT (SEI) style (SSVC)",
+      "platform_fit": "arm-ok",
+      "url": "https://github.com/cisagov/vulnrichment",
+      "path": "cards/certcc-ssvc-vulnrichment.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Decision-tree triage of vulnerabilities and CISA's public per-CVE scores; the inputs to BOD 26-04 patch deadlines."
+    },
+    {
+      "id": "project-nist-mscp",
+      "type": "project",
+      "title": "NIST macOS Security Compliance Project (mSCP)",
+      "topic": [
+        "hardening",
+        "compliance"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "CC BY 4.0",
+      "platform_fit": "arm-ok",
+      "url": "https://github.com/usnistgov/macos_security",
+      "path": "cards/nist-macos-security.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "NIST, NASA, DISA and LANL project that turns NIST 800-53 controls into one YAML rule and shell check per macOS setting."
+    },
+    {
+      "id": "project-cisa-prescup",
+      "type": "project",
+      "title": "CISA President's Cup challenge archive",
+      "topic": [
+        "ctf",
+        "practice"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "Varies by season: MIT or MIT (SEI) for Seasons 1 to 5, Season 6 round 1 and the labs (Season 5 also carries a CC BY-NC 4.0 notice); CC0 and Apache-2.0 for the rest of Season 6 and Season 7",
+      "platform_fit": "arm-partial",
+      "url": "https://github.com/cisagov/prescup-challenges",
+      "path": "cards/cisa-presidents-cup.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Seven seasons of federal competition challenges with solution folders, plus 19 guided skilling labs mapped to NICE roles."
+    },
+    {
+      "id": "project-mitre-hipcheck",
+      "type": "project",
+      "title": "Hipcheck (MITRE)",
+      "topic": [
+        "supply-chain"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "Apache-2.0",
+      "platform_fit": "arm-ok",
+      "url": "https://github.com/mitre/hipcheck",
+      "path": "cards/mitre-hipcheck.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Plugin-based scoring of open-source repos and packages for development-practice risk and signs of supply chain attack."
+    },
+    {
+      "id": "project-sandia-vrdp",
+      "type": "project",
+      "title": "Sandia VRDP vulnerability research course",
+      "topic": [
+        "vulnerability-research",
+        "reverse-engineering"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "BSD-3-Clause style (NTESS)",
+      "platform_fit": "n/a",
+      "url": "https://github.com/sandialabs/vrdp-snl-course",
+      "path": "cards/sandia-vrdp-course.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Sandia's course guide for new vulnerability researchers: bottom-up auditing, Ghidra and gdb guides, spot-the-bug exercises from real CVEs."
+    },
+    {
+      "id": "project-cmu-ghosts",
+      "type": "project",
+      "title": "GHOSTS user simulation (CMU SEI)",
+      "topic": [
+        "cyber-range",
+        "simulation"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "MIT",
+      "platform_fit": "arm-partial",
+      "url": "https://github.com/cmu-sei/GHOSTS",
+      "path": "cards/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Simulated users, optionally LLM driven, that create realistic activity and traffic in lab networks."
+    },
+    {
+      "id": "project-nist-caisi-evals",
+      "type": "project",
+      "title": "CAISI cyber evaluations (NIST)",
+      "topic": [
+        "ai-agents",
+        "evaluation"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "none stated",
+      "platform_fit": "unknown",
+      "url": "https://github.com/usnistgov/caisi-cyber-evals",
+      "path": "cards/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Runs AI agents on CVE-Bench, Cybench and pwn.college tasks with Inspect. Last push 2026-01-06."
+    },
+    {
+      "id": "project-cisa-decider",
+      "type": "project",
+      "title": "Decider and Playbook-NG (CISA)",
+      "topic": [
+        "attack-mapping",
+        "incident-response"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "CC BY 4.0",
+      "platform_fit": "web",
+      "url": "https://github.com/cisagov/decider",
+      "path": "cards/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Decider maps report text to ATT&CK; Playbook-NG matches findings to countermeasures."
+    },
+    {
+      "id": "project-nsa-elitewolf",
+      "type": "project",
+      "title": "ELITEWOLF OT monitoring signatures (NSA)",
+      "topic": [
+        "ics",
+        "detection"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "CC0-1.0 (US government work)",
+      "platform_fit": "n/a",
+      "url": "https://github.com/nsacyber/ELITEWOLF",
+      "path": "cards/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Signatures and analytics for monitoring OT networks. Last push 2024-01-07."
+    },
+    {
+      "id": "study-bod-26-04-ssvc",
+      "type": "study",
+      "title": "Study: rebuilding BOD 26-04 patch deadlines from public data",
+      "topic": [
+        "vulnerability-management"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "MIT (script); CC0 (data)",
+      "platform_fit": "arm-ok",
+      "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+      "path": "studies/bod-26-04-ssvc/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "CERT/CC table matches CISA's 16 rows; all 1,792 KEV CVEs have CISA SSVC values; internet exposure moves 59 percent of KEV CVEs to faster deadlines."
+    },
+    {
+      "id": "source-overview",
+      "type": "source",
+      "title": "Source map: where good cyber knowledge lives",
+      "topic": [
+        "discovery"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "n/a",
+      "url": "https://www.osti.gov/",
+      "path": "sources/README.md",
+      "tag": "INFERRED",
+      "date_checked": "2026-11-24",
+      "summary": "National labs, agencies, FFRDCs, free university courses, artifact-backed papers, research teams, and a method for finding lesser-known projects."
+    },
+    {
+      "id": "source-seed-labs",
+      "type": "source",
+      "title": "SEED Labs (Syracuse University)",
+      "topic": [
+        "hands-on-labs"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "CC BY-NC-SA 4.0",
+      "platform_fit": "arm-partial",
+      "url": "https://seedsecuritylabs.org/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "40+ NSF-funded hands-on security labs used at 1,180 institutions, with an Apple Silicon setup path."
+    },
+    {
+      "id": "source-berkeley-cs161",
+      "type": "source",
+      "title": "Berkeley CS 161 Computer Security textbook",
+      "topic": [
+        "fundamentals"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "CC BY-SA 4.0",
+      "platform_fit": "web",
+      "url": "https://textbook.cs161.org/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Free 39-chapter textbook: memory safety, crypto, web and network security."
+    },
+    {
+      "id": "source-cybok",
+      "type": "source",
+      "title": "CyBOK 1.2 (Cyber Security Body of Knowledge)",
+      "topic": [
+        "fundamentals"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "see site",
+      "platform_fit": "web",
+      "url": "https://www.cybok.org/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Free reference covering 21 knowledge areas, written by 115 experts."
+    },
+    {
+      "id": "source-secartifacts",
+      "type": "source",
+      "title": "Security Research Artifacts",
+      "topic": [
+        "research-papers"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://secartifacts.github.io/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Lists security papers whose code and data went through artifact review, plus a separate list of non-evaluated artifacts."
+    },
+    {
+      "id": "source-cisagov-github",
+      "type": "source",
+      "title": "CISA on GitHub",
+      "topic": [
+        "government-code"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "varies",
+      "platform_fit": "web",
+      "url": "https://github.com/cisagov",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "About 500 public repos: KEV data, Vulnrichment, President's Cup, Malcolm, ScubaGear, Thorium and more."
+    },
+    {
+      "id": "source-cmu-sei-certcc",
+      "type": "source",
+      "title": "CMU SEI and CERT/CC",
+      "topic": [
+        "vulnerability-management",
+        "research"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "varies",
+      "platform_fit": "web",
+      "url": "https://kb.cert.org/vuls/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Vulnerability notes, SSVC, Kaiju, GHOSTS, cyber range tools and the SEI digital library."
+    },
+    {
+      "id": "source-doe-cyberforce",
+      "type": "source",
+      "title": "DOE CyberForce Program",
+      "topic": [
+        "competition",
+        "careers"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://cyberforce.energy.gov/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "DOE student cyber-physical defense competitions; 18+ and enrolled in college for Conquer the Hill. Public 101 Library."
+    },
+    {
+      "id": "source-dfir-report",
+      "type": "source",
+      "title": "The DFIR Report",
+      "topic": [
+        "incident-response"
+      ],
+      "level": "intermediate",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://thedfirreport.com/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "Detailed intrusion timelines from real cases; good tabletop material."
+    },
+    {
+      "id": "source-cae-sfs",
+      "type": "source",
+      "title": "CAE in Cybersecurity and CyberCorps SFS",
+      "topic": [
+        "careers",
+        "college"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "n/a",
+      "platform_fit": "web",
+      "url": "https://www.caecommunity.org/",
+      "path": "sources/README.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-11-24",
+      "summary": "NSA-designated college programs and the federal scholarship-for-service program, for choosing colleges."
+    },
+    {
+      "id": "hidden-neutron-proof",
+      "type": "project",
+      "title": "A zero-knowledge proof made of neutrons",
+      "topic": [
+        "cyber-project",
+        "cryptography",
+        "zero-knowledge"
+      ],
+      "level": "advanced",
+      "cost": "free",
+      "license": "not checked",
+      "platform_fit": "unknown",
+      "url": "https://www.nature.com/articles/ncomms12890",
+      "path": "projects/cryptography.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-21",
+      "summary": "Neutrons compare two objects so a match proves they agree without revealing the design."
+    },
+    {
+      "id": "attack-t1204",
+      "type": "technique",
+      "title": "T1204 User Execution",
+      "topic": [
+        "execution"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MITRE ATT&CK terms of use",
+      "platform_fit": "n/a",
+      "url": "https://attack.mitre.org/techniques/T1204/",
+      "path": "techniques/most-used.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "You run it for them: open the attachment, paste the command, install the fake update."
+    },
+    {
+      "id": "attack-t1027",
+      "type": "technique",
+      "title": "T1027 Obfuscated Files or Information",
+      "topic": [
+        "stealth"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MITRE ATT&CK terms of use",
+      "platform_fit": "n/a",
+      "url": "https://attack.mitre.org/techniques/T1027/",
+      "path": "techniques/most-used.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "The file is scrambled so a scanner can't read what it does."
+    },
+    {
+      "id": "attack-t1036",
+      "type": "technique",
+      "title": "T1036 Masquerading",
+      "topic": [
+        "stealth"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MITRE ATT&CK terms of use",
+      "platform_fit": "n/a",
+      "url": "https://attack.mitre.org/techniques/T1036/",
+      "path": "techniques/most-used.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Bad file, trusted name: `svchost.exe` in the wrong folder, or `invoice.pdf.exe`."
+    },
+    {
+      "id": "attack-t1560",
+      "type": "technique",
+      "title": "T1560 Archive Collected Data",
+      "topic": [
+        "collection"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MITRE ATT&CK terms of use",
+      "platform_fit": "n/a",
+      "url": "https://attack.mitre.org/techniques/T1560/",
+      "path": "techniques/most-used.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Stolen files get zipped, often with a password, before they leave."
+    },
+    {
+      "id": "attack-t1070",
+      "type": "technique",
+      "title": "T1070 Indicator Removal",
+      "topic": [
+        "stealth"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MITRE ATT&CK terms of use",
+      "platform_fit": "n/a",
+      "url": "https://attack.mitre.org/techniques/T1070/",
+      "path": "techniques/most-used.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "They wipe logs and delete their files to hide what happened."
+    },
+    {
+      "id": "attack-t1218",
+      "type": "technique",
+      "title": "T1218 System Binary Proxy Execution",
+      "topic": [
+        "stealth"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MITRE ATT&CK terms of use",
+      "platform_fit": "n/a",
+      "url": "https://attack.mitre.org/techniques/T1218/",
+      "path": "techniques/most-used.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "They use a program that came with the system to run their code, so nothing new shows up."
+    },
+    {
+      "id": "attack-t1005",
+      "type": "technique",
+      "title": "T1005 Data from Local System",
+      "topic": [
+        "collection"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MITRE ATT&CK terms of use",
+      "platform_fit": "n/a",
+      "url": "https://attack.mitre.org/techniques/T1005/",
+      "path": "techniques/most-used.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "They search the computer for files worth taking."
+    },
+    {
+      "id": "attack-t1047",
+      "type": "technique",
+      "title": "T1047 Windows Management Instrumentation",
+      "topic": [
+        "execution"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MITRE ATT&CK terms of use",
+      "platform_fit": "n/a",
+      "url": "https://attack.mitre.org/techniques/T1047/",
+      "path": "techniques/most-used.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "They use Windows' own remote management tool to run commands."
+    },
+    {
+      "id": "attack-t1090",
+      "type": "technique",
+      "title": "T1090 Proxy",
+      "topic": [
+        "command-and-control"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MITRE ATT&CK terms of use",
+      "platform_fit": "n/a",
+      "url": "https://attack.mitre.org/techniques/T1090/",
+      "path": "techniques/most-used.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Traffic hops through other machines so you can't see where it came from."
+    },
+    {
+      "id": "attack-t1203",
+      "type": "technique",
+      "title": "T1203 Exploitation for Client Execution",
+      "topic": [
+        "execution"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MITRE ATT&CK terms of use",
+      "platform_fit": "n/a",
+      "url": "https://attack.mitre.org/techniques/T1203/",
+      "path": "techniques/most-used.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "A booby-trapped file or page uses a bug in your browser or reader to run code."
+    },
+    {
+      "id": "attack-t1574",
+      "type": "technique",
+      "title": "T1574 Hijack Execution Flow",
+      "topic": [
+        "stealth",
+        "execution"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MITRE ATT&CK terms of use",
+      "platform_fit": "n/a",
+      "url": "https://attack.mitre.org/techniques/T1574/",
+      "path": "techniques/most-used.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "They swap in a library or path the program trusts, so the good program loads bad code."
+    },
+    {
+      "id": "attack-t1555",
+      "type": "technique",
+      "title": "T1555 Credentials from Password Stores",
+      "topic": [
+        "credential-access"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MITRE ATT&CK terms of use",
+      "platform_fit": "n/a",
+      "url": "https://attack.mitre.org/techniques/T1555/",
+      "path": "techniques/most-used.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "They pull saved passwords out of the browser or the system password store."
+    },
+    {
+      "id": "attack-t1102",
+      "type": "technique",
+      "title": "T1102 Web Service",
+      "topic": [
+        "command-and-control"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MITRE ATT&CK terms of use",
+      "platform_fit": "n/a",
+      "url": "https://attack.mitre.org/techniques/T1102/",
+      "path": "techniques/most-used.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Commands hide in a normal site, such as a paste page or a cloud drive."
+    },
+    {
+      "id": "attack-t1505",
+      "type": "technique",
+      "title": "T1505 Server Software Component",
+      "topic": [
+        "persistence"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MITRE ATT&CK terms of use",
+      "platform_fit": "n/a",
+      "url": "https://attack.mitre.org/techniques/T1505/",
+      "path": "techniques/most-used.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "They leave a hidden page or plug-in on a server so they can come back. A web shell is the usual one."
+    },
+    {
+      "id": "attack-t1189",
+      "type": "technique",
+      "title": "T1189 Drive-by Compromise",
+      "topic": [
+        "initial-access"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "MITRE ATT&CK terms of use",
+      "platform_fit": "n/a",
+      "url": "https://attack.mitre.org/techniques/T1189/",
+      "path": "techniques/most-used.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Just visiting a hacked site is enough."
+    },
+    {
+      "id": "guide-whats-this-called-security",
+      "type": "guide",
+      "title": "What's this called? Security problems by symptom",
+      "topic": [
+        "web-security",
+        "detection",
+        "learning"
+      ],
+      "level": "beginner",
+      "cost": "free",
+      "license": "CC BY 4.0",
+      "platform_fit": "n/a",
+      "url": "https://cheatsheetseries.owasp.org/",
+      "path": "guides/whats-this-called.md",
+      "tag": "KNOWN",
+      "date_checked": "2026-12-22",
+      "summary": "Nineteen security problems described by what you see, each with its real name, a first move and sources."
     }
   ]
 }

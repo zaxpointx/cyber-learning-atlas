@@ -1,6 +1,6 @@
 # Hands-on lab path
 
-Twelve labs plus setup, Security+ level and up, all on your own Mac mini in UTM VMs (and your Cisco 1941). One lab a week gets you through in about three months.
+Thirteen labs plus setup, Security+ level and up, all on your own Mac in UTM virtual machines, plus one lab for an old Cisco router. One lab a week gets you through in about three months.
 
 **Read [SAFETY.md](SAFETY.md) first.** Every lab runs only on machines you own, on an isolated lab network.
 
@@ -23,12 +23,13 @@ After each lab, write it up with [WRITEUP-TEMPLATE.md](WRITEUP-TEMPLATE.md). The
 | 10 | [Patch priorities with KEV](10-kev-patch-priorities.md) | Beginner | 1 to 2 h | kev_lookup.py, EPSS | T1190 |
 | 11 | [Tabletop a real incident](11-tabletop-from-a-real-incident.md) | Beginner | 1 to 2 h | NIST 800-61r3, your agent | varies |
 | 12 | [Secrets and supply chain](12-secrets-and-supply-chain.md) | Beginner | 1 to 2 h | Gitleaks, pre-commit | T1195, T1552 |
+| 13 | [Build a login, break it, fix it](13-build-break-fix-a-login.md) | Beginner+ | 3 to 5 h | Python only | T1190, T1110, T1539 |
 
 Times are our estimates. [INFERRED]
 
 ## Suggested order
 
-0, 1, 2, 3, 4 (foundations) then 10, 12 (quick wins) then 5, 6, 7, 8 (the home SOC) then 9 and 11 whenever you want a change of pace.
+0, 1, 2, 3, 4 (foundations) then 10, 12 (quick wins) then 5, 6, 7, 8 (the home SOC) then 9 and 11 whenever you want a change of pace. If you write code, do 13 early: it needs nothing but Python.
 
 **Key takeaway:** labs 5 through 8 together are a working home SOC: a network sensor, a SIEM, detection rules, and a way to test them. That's the same skill set the SOC job posts in the ORNL and Y-12 atlases ask for. See [real-world/](../real-world/README.md).
 
@@ -39,7 +40,7 @@ CompTIA's new Security+ V8 launched November 17, 2026, with five domains. [KNOWN
 | Domain (exam weight) | Labs that practice it |
 |---|---|
 | General Security Concepts (16%) | 0, 3, 12 |
-| Threats, Vulnerabilities, and Attacks (24%) | 1, 4, 9, 10 |
+| Threats, Vulnerabilities, and Attacks (24%) | 1, 4, 9, 10, 13 |
 | Security Architecture (19%) | 0, 2, 3 |
 | Security Operations (27%) | 4, 5, 6, 7, 8, 10, 11 |
 | Security Program Management and Oversight (14%) | 10, 11 |
@@ -63,3 +64,4 @@ Copy this into your own notes and check them off:
 - [ ] Lab 10
 - [ ] Lab 11
 - [ ] Lab 12
+- [ ] Lab 13

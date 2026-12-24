@@ -8,7 +8,7 @@
 
 ## First, the honest part about your router
 
-Cisco's end-of-life notice for the Cisco ONE 1941 and 1921 bundles lists the end of vulnerability and security support as **September 28, 2021** and the last date of support as **September 30, 2023**. [KNOWN: Cisco EOL notice EOL12141, https://www.cisco.com/c/en/us/products/collateral/routers/1900-series-integrated-services-routers-isr/eos-eol-notice-c51-740520.html] The plain CISCO1941/K9 part has its own notice, which we haven't confirmed, but it is from the same era. [INFERRED]
+Cisco's end-of-life notice for the Cisco 1941 and 1921 routers lists the end of vulnerability and security support as **September 28, 2021** and the last date of support as **September 30, 2023**. [KNOWN: Cisco EOL notice EOL12141, https://www.cisco.com/c/en/us/products/collateral/routers/1900-series-integrated-services-routers-isr/eos-eol-notice-c51-740520.html] The plain CISCO1941/K9 part is on its product list. [KNOWN: same notice, read in a May 2026 web archive copy because Cisco's page refused us]
 
 **What this means for you:** no new security fixes. It's a great lab router and a bad internet router. Keep it inside your lab.
 
@@ -27,7 +27,7 @@ Cisco's end-of-life notice for the Cisco ONE 1941 and 1921 bundles lists the end
    show users
    show ip interface brief
    ```
-   AA25-239A says attackers often added ACLs, turned on SSH on odd high ports, enabled HTTP servers and abused SNMP with default community strings like "public" and "private". [KNOWN]
+   AA25-239A says attackers changed ACLs, opened services such as SSH (in some cases on odd high ports) and HTTP servers, and used SNMP. It says many hacked devices used well-known community strings like "public" and "private". [KNOWN]
 3. **Turn off the web server:**
    ```
    conf t

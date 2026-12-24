@@ -8,7 +8,7 @@
 
 ## Setup
 
-- `sensor` VM with at least 6 to 8 GB RAM. Wazuh's central components support 64-bit Intel, AMD or ARM Linux. [KNOWN: Wazuh docs] The `wazuh/wazuh-manager` Docker image has arm64 builds. [KNOWN: Docker Hub]
+- `sensor` VM with at least 6 to 8 GB RAM. Wazuh's central components support 64-bit Intel, AMD or ARM Linux. [KNOWN: Wazuh docs] The `wazuh/wazuh-manager` Docker image has arm64 builds for recent 4.14 and 5.0 tags, but the 4.10 tags are Intel/AMD only. [KNOWN: Docker Hub, checked 2026-12-22]
 - Follow Wazuh's official install guide (the single-node Docker deployment is the easiest): https://documentation.wazuh.com/current/index.html
 - Install the Wazuh agent on `target` and point it at the sensor.
 - Install osquery on `target` from https://osquery.io/ (official Linux aarch64 packages exist). [KNOWN: osquery GitHub releases]
@@ -17,7 +17,7 @@
 
 1. **Baseline:** in the Wazuh dashboard, look at the alerts from `target` for 10 minutes of normal use. That's "normal".
 2. **Create a user** on `target`: `sudo useradd -m backdoor_test`. Find the alert in Wazuh.
-3. **Change a watched file:** Wazuh's file integrity monitoring watches `/etc` by default on Linux. [INFERRED: check `ossec.conf` syscheck section] Edit `/etc/hosts` and find the alert.
+3. **Change a watched file:** Wazuh's file integrity monitoring watches `/etc` by default on Linux, but it only scans every 12 hours. [KNOWN: [Wazuh syscheck reference](https://documentation.wazuh.com/current/user-manual/reference/ossec-conf/syscheck.html)] To see the alert right away, add `realtime="yes"` to the `/etc` line in the agent's `ossec.conf` and restart the agent. Then edit `/etc/hosts` and find the alert.
 4. **Add an SSH key** to a user's `~/.ssh/authorized_keys` and see if Wazuh notices. If not, add that path to syscheck and try again.
 5. **Ask osquery questions:**
    ```sql
